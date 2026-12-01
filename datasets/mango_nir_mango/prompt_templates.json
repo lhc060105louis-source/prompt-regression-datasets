@@ -1,0 +1,9 @@
+{
+  "fruit_dry_matter": {
+    "target_name": "mango flesh dry matter",
+    "unit": "percent of fresh weight",
+    "type": "continuous",
+    "instruction": "Estimate the dry matter content of this mango's flesh from an intact-fruit near-infrared spectrum.",
+    "field_description": "absorbance contains 103 spectral absorbance measurements, ordered from 684 nm through 990 nm inclusive at 3 nm intervals."
+  }
+}

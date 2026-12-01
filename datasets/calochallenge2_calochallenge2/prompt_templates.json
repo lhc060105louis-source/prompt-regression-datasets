@@ -1,0 +1,9 @@
+{
+  "incident_electron_energy": {
+    "target_name": "incident electron energy",
+    "unit": "MeV",
+    "type": "continuous",
+    "instruction": "Estimate the incoming electron energy from a simulated shower in the CaloChallenge Dataset 2 silicon–tungsten sampling calorimeter.",
+    "field_description": "layer_deposits_mev lists 45 absolute energies deposited in the active silicon layers, in MeV, ordered from the front to the back of the detector."
+  }
+}

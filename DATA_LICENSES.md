@@ -359,3 +359,59 @@ Leonardo Mauro Pereira Moraes and Robson Leonardo Ferreira Cordeiro. SMMnet: A S
 Blair, M., Thompson, J., Henrey, A., and Chen, B. (2013). SkillCraft1 Master Table Dataset. UCI Machine Learning Repository. https://doi.org/10.24432/C5161N. Study: https://doi.org/10.1371/journal.pone.0075129
 
 [Source](https://archive.ics.uci.edu/dataset/272/skillcraft1+master+table+dataset) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Source manifest](sources/uci_272/source_manifest.json) · [Preparation and changes](datasets/uci_272_starcraft/metadata.json)
+
+## Release 2.6.0 attribution
+
+### QM9 equilibrium molecular dipole moments
+
+Ramakrishnan R, Dral PO, Rupp M and von Lilienfeld OA. Quantum chemistry structures and properties of 134 kilo molecules. Scientific Data 1, 140022 (2014). doi:10.1038/sdata.2014.22.
+
+[Source](https://doi.org/10.6084/m9.figshare.c.978904.v5) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Source inventory](sources/qm9/source_manifest.json) · [Preparation and scope](datasets/qm9_qm9/metadata.json)
+
+### Perovskite Database reverse-scan device efficiency
+
+Jacobsson TJ et al. The Perovskite Database (Archive), v1.0.1, doi:10.5281/zenodo.5837035. An open-access database and analysis tool for perovskite solar cells based on the FAIR data principles, Nature Energy 7, 107–115 (2022), doi:10.1038/s41560-021-00941-3.
+
+[Source](https://zenodo.org/records/5837035) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Source inventory](sources/perovskite_db/source_manifest.json) · [Preparation and scope](datasets/perovskite_db_perovskite/metadata.json)
+
+### Paderborn PMSM rotor magnet temperature
+
+Wilhelm Kirchgässner, Oliver Wallscheid and Joachim Böcker, Electric Motor Temperature, Paderborn University LEA. Kaggle, 2021. DOI: 10.34740/KAGGLE/DSV/2161054.
+
+[Source](https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [Source inventory](sources/paderborn_pmsm/source_manifest.json) · [Preparation and scope](datasets/paderborn_pmsm_pmsm/metadata.json)
+
+### OMNI 2 near-Earth solar-wind speed six hours ahead
+
+Papitashvili, N. E. and King, J. H. (2020). OMNI Hourly Data Set. NASA SPDF. https://doi.org/10.48322/1shr-ht18. Accessed 2026-11-27. We acknowledge the contributing experiment teams and the creators of OMNI at NASA/GSFC.
+
+[Source](https://omniweb.gsfc.nasa.gov/html/ow_data.html) · [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) · [Source inventory](sources/omni2/source_manifest.json) · [Preparation and scope](datasets/omni2_omni2/metadata.json)
+
+### CaloChallenge Dataset 2 electron energy reconstruction
+
+Faucci Giannelli, M., Kasieczka, G., Krause, C., Nachman, B., Salamani, D., Shih, D., and Zaborowska, A. (2022). Fast Calorimeter Simulation Challenge 2022 – Dataset 2 (v1). https://doi.org/10.5281/zenodo.6366271
+
+[Source](https://zenodo.org/records/6366271) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Source inventory](sources/calochallenge2/source_manifest.json) · [Preparation and scope](datasets/calochallenge2_calochallenge2/metadata.json)
+
+### TESS-Keck Survey measured transiting planet masses
+
+Polanski, A. S. et al. (2024). The TESS-Keck Survey. XX. 15 New TESS Planets and a Uniform RV Analysis of All Survey Targets. ApJS 272, 32. https://doi.org/10.3847/1538-4365/ad4484. MacDougall, M. G. et al. (2023). The TESS-Keck Survey. XV. Precise Properties of 108 TESS Planets and Their Host Stars. AJ 166, 33. https://doi.org/10.3847/1538-3881/acd557. Cross-check using the NASA Exoplanet Archive, operated by Caltech under contract with NASA, 2026-12-01; Christiansen et al. (2025), https://doi.org/10.3847/PSJ/ade3c2.
+
+[Source](https://doi.org/10.3847/1538-4365/ad4484) · [CC BY 4.0 for original data from the two journal articles](https://creativecommons.org/licenses/by/4.0/) · [Source inventory](sources/tess_keck_rv/source_manifest.json) · [Preparation and scope](datasets/tess_keck_rv_tess_keck_rv/metadata.json)
+
+### USCrop county corn yields
+
+Joshua Fan, Junwen Bai, Zhiyun Li, Ariel Ortiz-Bobea and Carla Gomes. USCrop: County-level crop yield, weather, and soil data for the United States (1981–2020). Cornell eCommons, 2025. https://hdl.handle.net/1813/117262
+
+[Source](https://ecommons.cornell.edu/entities/publication/867a510e-9a59-4466-9f56-1a3a432b200e) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Source inventory](sources/cornell_uscrop/source_manifest.json) · [Preparation and scope](datasets/cornell_uscrop_uscrop/metadata.json)
+
+### Intact mango near-infrared spectra and dry matter
+
+Anderson et al. Dataset of NIR spectrum for intact mango fruits, Mendeley Data, v2. https://doi.org/10.17632/46htwnp833.2. Associated study: Anderson, Walsh, Subedi and Hayes (2020), https://doi.org/10.1016/j.postharvbio.2020.111202
+
+[Source](https://data.mendeley.com/datasets/46htwnp833/2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Source inventory](sources/mango_nir/source_manifest.json) · [Preparation and scope](datasets/mango_nir_mango/metadata.json)
+
+### World Development Indicators real GDP growth
+
+World Bank, World Development Indicators, GDP growth (annual %), NY.GDP.MKTP.KD.ZG. Sources: official national accounts, OECD, and World Bank estimates.
+
+[Source](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Source inventory](sources/worldbank_wdi/source_manifest.json) · [Preparation and scope](datasets/worldbank_wdi_wdi/metadata.json)

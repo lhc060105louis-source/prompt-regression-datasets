@@ -1,0 +1,9 @@
+{
+  "planet_mass": {
+    "target_name": "radial-velocity-inferred mass of a transiting planet",
+    "unit": "Earth masses",
+    "type": "continuous",
+    "instruction": "Estimate the mass of this transiting exoplanet from its transit properties and the mass of its host star.",
+    "field_description": "transit_period_days is the measured orbital period in days. planet_radius_earth_radii is the transit-derived planet radius in units of Earth's radius. host_mass_solar_masses is the estimated stellar mass in units of the Sun's mass."
+  }
+}

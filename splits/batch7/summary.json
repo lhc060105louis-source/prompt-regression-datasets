@@ -1,0 +1,47 @@
+{
+  "qm9": {
+    "train": 91582,
+    "validation": 19625,
+    "test": 19624
+  },
+  "perovskite_db": {
+    "train": 23660,
+    "validation": 5070,
+    "test": 5070
+  },
+  "paderborn_pmsm": {
+    "train": 7737,
+    "validation": 1670,
+    "test": 1654
+  },
+  "omni2": {
+    "train": 7948,
+    "validation": 1407,
+    "test": 1393
+  },
+  "calochallenge2": {
+    "train": 180025,
+    "validation": 9975,
+    "test": 10000
+  },
+  "tess_keck_rv": {
+    "train": 38,
+    "validation": 8,
+    "test": 8
+  },
+  "cornell_uscrop": {
+    "train": 62361,
+    "validation": 7859,
+    "test": 7257
+  },
+  "mango_nir": {
+    "train": 7413,
+    "validation": 2830,
+    "test": 1448
+  },
+  "worldbank_wdi": {
+    "train": 8500,
+    "validation": 1045,
+    "test": 1032
+  }
+}

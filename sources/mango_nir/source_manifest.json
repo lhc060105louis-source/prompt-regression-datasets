@@ -1,0 +1,20 @@
+{
+  "source_url": "https://data.mendeley.com/datasets/46htwnp833/2",
+  "version": "Mendeley Data v2 (2020-08-27)",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "data_license_evidence": "https://data.mendeley.com/datasets/46htwnp833/2"
+  },
+  "citation": "Anderson et al. Dataset of NIR spectrum for intact mango fruits, Mendeley Data, v2. https://doi.org/10.17632/46htwnp833.2. Associated study: Anderson, Walsh, Subedi and Hayes (2020), https://doi.org/10.1016/j.postharvbio.2020.111202",
+  "files": [
+    {
+      "relativepath": "raw/mango_nir/NAnderson2020MendeleyMangoNIRData.csv",
+      "url": "https://data.mendeley.com/public-files/datasets/46htwnp833/files/62760987-c0a4-48c7-86cd-eb9d60f77e48/file_downloaded",
+      "sha256": "86159e2df9244fa52f821856ea003f562ef7f6a031dd08794e3cd4458f0f153f",
+      "bytes": 34375368
+    }
+  ],
+  "preparation": "See preprocessing/batch7 and per-dataset metadata.",
+  "raw_archives_included": false
+}

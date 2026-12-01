@@ -1,0 +1,118 @@
+{
+  "name": "Perovskite Database reverse-scan device efficiency",
+  "dataset_id": "perovskite_db",
+  "dataset_family": "perovskite_database_project",
+  "candidate_id": "B7-PEROVSKITE",
+  "version": "2.6.0",
+  "source_url": "https://zenodo.org/records/5837035",
+  "source_citation": "Jacobsson TJ et al. The Perovskite Database (Archive), v1.0.1, doi:10.5281/zenodo.5837035. An open-access database and analysis tool for perovskite solar cells based on the FAIR data principles, Nature Energy 7, 107–115 (2022), doi:10.1038/s41560-021-00941-3.",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/perovskite/perovskitedatabase_data-v1.0.1.zip",
+      "url": "https://zenodo.org/api/records/5837035/files/Jesperkemist%2Fperovskitedatabase_data-v1.0.1.zip/content",
+      "sha256": "4de4e9756bad9c9ba7407fe621345666fad79b3bb6bbe24396495f7f490ceae4",
+      "bytes": 3317874
+    }
+  ],
+  "raw_rows_selected": 42443,
+  "excluded_source_rows": 4533,
+  "exclusion_counts": {
+    "outside_positive_efficiency_cohort": 67,
+    "different_or_missing_illumination": 2681,
+    "missing_or_unparseable_intensity_or_efficiency": 1691,
+    "missing_doi_or_design_specification": 94
+  },
+  "preparation": "Selected positive reverse-scan reported efficiency at 100 mW/cm² with case-insensitive AM 1.5. Required a paper DOI and four visible device design specifications with recorded non-placeholder values. Preserved original text case and omitted all device performance measurements from the prompt.",
+  "split_guidance": "Keep each paper and each identical visible input in one connected group. Put the largest connected component into train when evaluating unseen papers and designs; smaller evaluation groups represent the less-connected remainder.",
+  "excluded_input_columns": [
+    "paper_doi",
+    "Ref_ID",
+    "JV_reverse_scan_PCE",
+    "JV_default_PCE",
+    "JV_reverse_scan_Jsc",
+    "JV_reverse_scan_Voc",
+    "JV_reverse_scan_FF"
+  ],
+  "quality_findings": [
+    "6731 distinct normalized paper DOIs and 9281 design descriptions. Repeated descriptions can represent different devices from different papers. Source reports positive efficiencies for this selected cohort."
+  ],
+  "tasks": {
+    "reverse_scan_efficiency": {
+      "target_name": "reported reverse-scan power conversion efficiency",
+      "unit": "percent",
+      "type": "continuous",
+      "instruction": "Estimate the reported reverse current-voltage scan power conversion efficiency of this perovskite solar cell under AM 1.5 illumination at 100 mW/cm². The selected cohort has positive reported efficiencies.",
+      "field_description": "layer_stack gives the ordered device layers. architecture is the device architecture code (nip or pin where supplied); perovskite_composition and deposition_procedure preserve the reported absorber composition and fabrication description."
+    }
+  },
+  "source_version": "Archive v1.0.1, January 2022",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "perovskite_db",
+    "name": "Perovskite Database reverse-scan device efficiency",
+    "batch": 7,
+    "candidate_id": "B7-PEROVSKITE",
+    "raw_rows_selected": 42443,
+    "candidate_task_examples": 37910,
+    "output_examples": 33800,
+    "collapsed_duplicate_examples": 4110,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 4533,
+    "task_count": 1,
+    "split_groups": 2494,
+    "examples_with_null_input": 0,
+    "flagged_examples": 28808,
+    "identical_input_different_label_groups": 4289,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 33800
+    },
+    "source_url": "https://zenodo.org/records/5837035",
+    "files": [
+      {
+        "path": "datasets/perovskite_db_perovskite/part-00001.jsonl.gz",
+        "records": 16260,
+        "sha256": "b30146f5c9bfc375bf209e186c7f0ad7e3a15977538f85d421d176052d878030",
+        "bytes": 1140498
+      },
+      {
+        "path": "datasets/perovskite_db_perovskite/part-00002.jsonl.gz",
+        "records": 16440,
+        "sha256": "cb7321c27d42fee60634fe671a206ecbe99c5ee198ce7613419e5d3197d70199",
+        "bytes": 1147725
+      },
+      {
+        "path": "datasets/perovskite_db_perovskite/part-00003.jsonl.gz",
+        "records": 1100,
+        "sha256": "e4457e16731b0eb3896e385ce99f8f9d0fb02d58ea84fc028245edab55a3aafe",
+        "bytes": 82148
+      }
+    ],
+    "uncompressed_sha256": "2aa91f3279a2c235acd9f9a01364110abdb46f5cd91bad254db6084897c358ed"
+  },
+  "task_statistics": {
+    "reverse_scan_efficiency": {
+      "prompt_chars_min": 811,
+      "prompt_chars_max": 1073,
+      "records": 33800,
+      "label_min": 0.000225144,
+      "label_max": 25.4,
+      "label_mean": 11.9659365231,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {
+    "identical_input_multiple_labels": 28808
+  },
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

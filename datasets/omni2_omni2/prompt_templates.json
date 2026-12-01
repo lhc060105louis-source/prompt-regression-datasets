@@ -1,0 +1,9 @@
+{
+  "solar_wind_speed_6h": {
+    "target_name": "near-Earth solar-wind bulk speed six hours ahead",
+    "unit": "km/s",
+    "type": "continuous",
+    "instruction": "Predict the hourly mean near-Earth solar-wind bulk speed six hours after the last input hour.",
+    "field_description": "hourly_history lists six consecutive hourly measurements, oldest first. Each row gives average magnetic-field magnitude in nT, proton density in particles/cm^3, and bulk speed in km/s, in that order."
+  }
+}

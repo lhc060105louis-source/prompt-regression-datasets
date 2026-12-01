@@ -1,0 +1,104 @@
+{
+  "name": "Paderborn PMSM rotor magnet temperature",
+  "dataset_id": "paderborn_pmsm",
+  "dataset_family": "paderborn_electric_motor_temperature",
+  "candidate_id": "B7-PMSM",
+  "version": "2.6.0",
+  "source_url": "https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature",
+  "source_citation": "Wilhelm Kirchgässner, Oliver Wallscheid and Joachim Böcker, Electric Motor Temperature, Paderborn University LEA. Kaggle, 2021. DOI: 10.34740/KAGGLE/DSV/2161054.",
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "scope": "Source measurements and this adapted dataset. Preserve attribution, adaptation notice and the applicable share-alike terms."
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/pmsm/electric-motor-temperature-v3.zip",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/wkirgsn/electric-motor-temperature?datasetVersionNumber=3",
+      "sha256": "10e49e6220fa3c8a9d22c8bab8280ffe2d5e1e3380a6a18bcfc64ea2e8b56b92",
+      "bytes": 122212134
+    }
+  ],
+  "raw_rows_selected": 1330816,
+  "excluded_source_rows": 3496,
+  "preparation": "Split each contiguous measurement session into disjoint windows of 120 consecutive 2 Hz rows. Within each window, average each channel separately over twelve successive blocks of ten observations. Use the source permanent magnet temperature at the final row as the scalar target. Omit incomplete session tails.",
+  "split_guidance": "Assign each entire measurement profile to one partition. Session-local indices do not establish chronological order across different profiles. All sessions concern one prototype.",
+  "excluded_input_columns": [
+    "pm",
+    "stator_winding",
+    "stator_tooth",
+    "stator_yoke",
+    "torque",
+    "profile_id"
+  ],
+  "quality_findings": [
+    "69 measurement profiles supply 11061 non-overlapping complete windows. The 3496 trailing measurements belong to incomplete final windows."
+  ],
+  "tasks": {
+    "magnet_temperature": {
+      "target_name": "permanent magnet temperature at the end of the observation window",
+      "unit": "degrees Celsius",
+      "type": "continuous",
+      "instruction": "Estimate the temperature of the rotor permanent magnets in this test-bench synchronous motor at the end of the observed minute.",
+      "field_description": "history contains twelve successive five-second mean vectors in chronological order. history_columns gives the vector order. ambient and coolant are temperatures in degrees Celsius, motor_speed is rotational speed in rpm, i_d/i_q are direct/quadrature stator currents in amperes and u_d/u_q are the corresponding voltages in volts."
+    }
+  },
+  "source_version": "Electric Motor Temperature April 26, 2021 release (measures_v2.csv)",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "paderborn_pmsm",
+    "name": "Paderborn PMSM rotor magnet temperature",
+    "batch": 7,
+    "candidate_id": "B7-PMSM",
+    "raw_rows_selected": 1330816,
+    "candidate_task_examples": 11061,
+    "output_examples": 11061,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 3496,
+    "task_count": 1,
+    "split_groups": 69,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 11061
+    },
+    "source_url": "https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature",
+    "files": [
+      {
+        "path": "datasets/paderborn_pmsm_pmsm/part-00001.jsonl.gz",
+        "records": 7777,
+        "sha256": "9b5e6cb4aa546e68cfe87ecb4de35dadc906a2a885fd6f1a00bbb009bca8d4d6",
+        "bytes": 5251936
+      },
+      {
+        "path": "datasets/paderborn_pmsm_pmsm/part-00002.jsonl.gz",
+        "records": 3284,
+        "sha256": "353a441c9bf85034114de0a3557ea82de20e1aa250179d6c47ffad5638295f7d",
+        "bytes": 2377527
+      }
+    ],
+    "uncompressed_sha256": "9a9baddbf16b4f5eba292da836eaa924bc5d474004d974fe7a97699c30b8c9b4"
+  },
+  "task_statistics": {
+    "magnet_temperature": {
+      "prompt_chars_min": 1992,
+      "prompt_chars_max": 2181,
+      "records": 11061,
+      "label_min": 21.2195682526,
+      "label_max": 113.280525208,
+      "label_mean": 58.5908417012,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

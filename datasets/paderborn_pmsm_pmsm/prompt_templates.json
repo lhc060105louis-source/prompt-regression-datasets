@@ -1,0 +1,9 @@
+{
+  "magnet_temperature": {
+    "target_name": "permanent magnet temperature at the end of the observation window",
+    "unit": "degrees Celsius",
+    "type": "continuous",
+    "instruction": "Estimate the temperature of the rotor permanent magnets in this test-bench synchronous motor at the end of the observed minute.",
+    "field_description": "history contains twelve successive five-second mean vectors in chronological order. history_columns gives the vector order. ambient and coolant are temperatures in degrees Celsius, motor_speed is rotational speed in rpm, i_d/i_q are direct/quadrature stator currents in amperes and u_d/u_q are the corresponding voltages in volts."
+  }
+}

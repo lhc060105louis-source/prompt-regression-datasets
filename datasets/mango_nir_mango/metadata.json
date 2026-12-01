@@ -1,0 +1,103 @@
+{
+  "dataset_id": "mango_nir",
+  "dataset_family": "anderson_mango_spectroscopy",
+  "name": "Intact mango near-infrared spectra and dry matter",
+  "candidate_id": "B7-MANGO",
+  "source_url": "https://data.mendeley.com/datasets/46htwnp833/2",
+  "version": "2.6.0",
+  "source_citation": "Anderson et al. Dataset of NIR spectrum for intact mango fruits, Mendeley Data, v2. https://doi.org/10.17632/46htwnp833.2. Associated study: Anderson, Walsh, Subedi and Hayes (2020), https://doi.org/10.1016/j.postharvbio.2020.111202",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "data_license_evidence": "https://data.mendeley.com/datasets/46htwnp833/2"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/mango_nir/NAnderson2020MendeleyMangoNIRData.csv",
+      "url": "https://data.mendeley.com/public-files/datasets/46htwnp833/files/62760987-c0a4-48c7-86cd-eb9d60f77e48/file_downloaded",
+      "sha256": "86159e2df9244fa52f821856ea003f562ef7f6a031dd08794e3cd4458f0f153f",
+      "bytes": 34375368
+    }
+  ],
+  "raw_rows_selected": 11691,
+  "excluded_source_rows": 0,
+  "target_transform": "Published dry matter as percent of fresh weight.",
+  "preparation": "Select the 103 original absorbance columns at 3 nm increments from 684 to 990 nm inclusive. Source_refs use 1-based CSV data row numbers.",
+  "split_guidance": "Preserve the author's Cal/Tuning/Val Ext assignment as train/validation/test. The fourth season supplies the external test set. Group by season and harvest population.",
+  "quality_findings": [
+    "There are repeated scans per fruit; the 11691 spectra are drawn from approximately 4675 fruit. All 112 season/population pairs are disjoint across the supplied sets."
+  ],
+  "excluded_input_columns": [
+    "DM",
+    "Set"
+  ],
+  "tasks": {
+    "fruit_dry_matter": {
+      "target_name": "mango flesh dry matter",
+      "unit": "percent of fresh weight",
+      "type": "continuous",
+      "instruction": "Estimate the dry matter content of this mango's flesh from an intact-fruit near-infrared spectrum.",
+      "field_description": "absorbance contains 103 spectral absorbance measurements, ordered from 684 nm through 990 nm inclusive at 3 nm intervals."
+    }
+  },
+  "source_version": "Mendeley Data v2 (2020-08-27)",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "mango_nir",
+    "name": "Intact mango near-infrared spectra and dry matter",
+    "batch": 7,
+    "candidate_id": "B7-MANGO",
+    "raw_rows_selected": 11691,
+    "candidate_task_examples": 11691,
+    "output_examples": 11691,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 0,
+    "task_count": 1,
+    "split_groups": 112,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "train": 7413,
+      "validation": 2830,
+      "test": 1448
+    },
+    "source_url": "https://data.mendeley.com/datasets/46htwnp833/2",
+    "files": [
+      {
+        "path": "datasets/mango_nir_mango/part-00001.jsonl.gz",
+        "records": 9590,
+        "sha256": "728b599e6097e2e0c4a103d50d78d1e51b4d75e226f1f1db48706aeb0040bb2b",
+        "bytes": 5135459
+      },
+      {
+        "path": "datasets/mango_nir_mango/part-00002.jsonl.gz",
+        "records": 2101,
+        "sha256": "4916b937e8b705892be75efd2f075871ea7f27c415b626174a5cd5e2ba880f67",
+        "bytes": 1119978
+      }
+    ],
+    "uncompressed_sha256": "047fb2b0d7be55425266c7d774dc1d60e0bd8b0b1f83b8f5ea5fc995dc444f4d"
+  },
+  "task_statistics": {
+    "fruit_dry_matter": {
+      "prompt_chars_min": 1556,
+      "prompt_chars_max": 1586,
+      "records": 11691,
+      "label_min": 9.464606,
+      "label_max": 24.57715,
+      "label_mean": 16.2828347059,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

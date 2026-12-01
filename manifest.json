@@ -1,5 +1,5 @@
 {
-  "version": "2.5.0",
+  "version": "2.6.0",
   "created_date": "2026-11-09",
   "datasets": [
     {
@@ -2222,20 +2222,515 @@
       ],
       "uncompressed_sha256": "c6b38117d89424699fb3da82cfec83f8f3c27fa96f0cc23f2e0a8f1ee0e04ecc",
       "uci_id": 272
+    },
+    {
+      "dataset_id": "qm9",
+      "name": "QM9 equilibrium molecular dipole moments",
+      "batch": 7,
+      "candidate_id": "B7-QM9",
+      "raw_rows_selected": 133885,
+      "candidate_task_examples": 130831,
+      "output_examples": 130831,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 3054,
+      "task_count": 1,
+      "split_groups": 710,
+      "examples_with_null_input": 0,
+      "flagged_examples": 246,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 130831
+      },
+      "source_url": "https://doi.org/10.6084/m9.figshare.c.978904.v5",
+      "files": [
+        {
+          "path": "datasets/qm9_qm9/part-00001.jsonl.gz",
+          "records": 12167,
+          "sha256": "afcfad518c30669c113c109c6bcc47347dcb403480b251cdcac5f0130af3a952",
+          "bytes": 6368065
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00002.jsonl.gz",
+          "records": 12006,
+          "sha256": "6da8b9977751d8c0dff5ea4cd61c5c2394075c82ef8aa5d5e84dac8a792eafaf",
+          "bytes": 6405286
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00003.jsonl.gz",
+          "records": 11951,
+          "sha256": "e1df8eddcac60c0f44010f316b0c73ad6956a84cafa52e4ae5031095fdba5733",
+          "bytes": 6406067
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00004.jsonl.gz",
+          "records": 11670,
+          "sha256": "a2b9ef8a7382f327d72d1a8c442767170fb7232d61cdcac44fcc837c66ba9b90",
+          "bytes": 6494848
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00005.jsonl.gz",
+          "records": 11212,
+          "sha256": "b64bcb992377339bed35e1bc0b20c1de95f8fba38d68be8a59f03359f2456a67",
+          "bytes": 6623472
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00006.jsonl.gz",
+          "records": 11180,
+          "sha256": "c8d1f35376789bfa70d2359eb28884abffdf1ff874c85541ecb09ed51f286f15",
+          "bytes": 6583906
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00007.jsonl.gz",
+          "records": 11114,
+          "sha256": "102c103cf8d7492d8bd48dc370d316f43cf0ebe3598e47da7beb6a31718c3c24",
+          "bytes": 6615275
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00008.jsonl.gz",
+          "records": 10920,
+          "sha256": "6ec1f546a9364289f3d932887a7ea90d687321aac64b51b8a0ecf22bb8ea03e0",
+          "bytes": 6685279
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00009.jsonl.gz",
+          "records": 10681,
+          "sha256": "14e374a4e0204b23eb28f76ba1f4831a98d7c2e4df72a6a9f20bd9c0d02d119b",
+          "bytes": 6734495
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00010.jsonl.gz",
+          "records": 10707,
+          "sha256": "791f35d8ec212e7c549a9110453bd238401f0cac3b7c41f35eb4faa3249f997a",
+          "bytes": 6711837
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00011.jsonl.gz",
+          "records": 10784,
+          "sha256": "9ae8789c10ee46bdba7ede218a078dd601c36a862a18a0c2d2c8820c6df62683",
+          "bytes": 6679115
+        },
+        {
+          "path": "datasets/qm9_qm9/part-00012.jsonl.gz",
+          "records": 6439,
+          "sha256": "629c41d389f33244969c1fd04ca2dcc1f7c9c7e13742f954cd611efd64926e60",
+          "bytes": 3093018
+        }
+      ],
+      "uncompressed_sha256": "e1ad87ebb37ad67eaa75f20f379d0e64a93113b454e0549360041157bffb04b6"
+    },
+    {
+      "dataset_id": "perovskite_db",
+      "name": "Perovskite Database reverse-scan device efficiency",
+      "batch": 7,
+      "candidate_id": "B7-PEROVSKITE",
+      "raw_rows_selected": 42443,
+      "candidate_task_examples": 37910,
+      "output_examples": 33800,
+      "collapsed_duplicate_examples": 4110,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 4533,
+      "task_count": 1,
+      "split_groups": 2494,
+      "examples_with_null_input": 0,
+      "flagged_examples": 28808,
+      "identical_input_different_label_groups": 4289,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 33800
+      },
+      "source_url": "https://zenodo.org/records/5837035",
+      "files": [
+        {
+          "path": "datasets/perovskite_db_perovskite/part-00001.jsonl.gz",
+          "records": 16260,
+          "sha256": "b30146f5c9bfc375bf209e186c7f0ad7e3a15977538f85d421d176052d878030",
+          "bytes": 1140498
+        },
+        {
+          "path": "datasets/perovskite_db_perovskite/part-00002.jsonl.gz",
+          "records": 16440,
+          "sha256": "cb7321c27d42fee60634fe671a206ecbe99c5ee198ce7613419e5d3197d70199",
+          "bytes": 1147725
+        },
+        {
+          "path": "datasets/perovskite_db_perovskite/part-00003.jsonl.gz",
+          "records": 1100,
+          "sha256": "e4457e16731b0eb3896e385ce99f8f9d0fb02d58ea84fc028245edab55a3aafe",
+          "bytes": 82148
+        }
+      ],
+      "uncompressed_sha256": "2aa91f3279a2c235acd9f9a01364110abdb46f5cd91bad254db6084897c358ed"
+    },
+    {
+      "dataset_id": "paderborn_pmsm",
+      "name": "Paderborn PMSM rotor magnet temperature",
+      "batch": 7,
+      "candidate_id": "B7-PMSM",
+      "raw_rows_selected": 1330816,
+      "candidate_task_examples": 11061,
+      "output_examples": 11061,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 3496,
+      "task_count": 1,
+      "split_groups": 69,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 11061
+      },
+      "source_url": "https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature",
+      "files": [
+        {
+          "path": "datasets/paderborn_pmsm_pmsm/part-00001.jsonl.gz",
+          "records": 7777,
+          "sha256": "9b5e6cb4aa546e68cfe87ecb4de35dadc906a2a885fd6f1a00bbb009bca8d4d6",
+          "bytes": 5251936
+        },
+        {
+          "path": "datasets/paderborn_pmsm_pmsm/part-00002.jsonl.gz",
+          "records": 3284,
+          "sha256": "353a441c9bf85034114de0a3557ea82de20e1aa250179d6c47ffad5638295f7d",
+          "bytes": 2377527
+        }
+      ],
+      "uncompressed_sha256": "9a9baddbf16b4f5eba292da836eaa924bc5d474004d974fe7a97699c30b8c9b4"
+    },
+    {
+      "dataset_id": "omni2",
+      "name": "OMNI 2 near-Earth solar-wind speed six hours ahead",
+      "batch": 7,
+      "candidate_id": "B7-OMNI2",
+      "raw_rows_selected": 131496,
+      "candidate_task_examples": 10748,
+      "output_examples": 10748,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 0,
+      "task_count": 1,
+      "split_groups": 10748,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 10748
+      },
+      "source_url": "https://omniweb.gsfc.nasa.gov/html/ow_data.html",
+      "files": [
+        {
+          "path": "datasets/omni2_omni2/part-00001.jsonl.gz",
+          "records": 10748,
+          "sha256": "8c197435bb0803855fcb936ba127bde5b45f36d5a3d5f59afa9149ce2e5b8895",
+          "bytes": 1517221
+        }
+      ],
+      "uncompressed_sha256": "31392b9ca64db9326698a5cd686b4ecb8273ebcde774fdfb2f4fb6e4345e1e0d"
+    },
+    {
+      "dataset_id": "calochallenge2",
+      "name": "CaloChallenge Dataset 2 electron energy reconstruction",
+      "batch": 7,
+      "candidate_id": "B7-CALOCHALLENGE2",
+      "raw_rows_selected": 200000,
+      "candidate_task_examples": 200000,
+      "output_examples": 200000,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 0,
+      "task_count": 1,
+      "split_groups": 200000,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "train": 100000,
+        "test": 100000
+      },
+      "source_url": "https://zenodo.org/records/6366271",
+      "files": [
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00001.jsonl.gz",
+          "records": 14039,
+          "sha256": "4ce2cdc46eb59201e0a362d690adb5ab30b80951702ddaccf9c4c7a4e72a78e4",
+          "bytes": 5673422
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00002.jsonl.gz",
+          "records": 14015,
+          "sha256": "ec26cdc27b858c85c16c8e4b9ce2813c3439061f711fd907e976687f8f547287",
+          "bytes": 5679146
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00003.jsonl.gz",
+          "records": 14004,
+          "sha256": "e48e7547296083856a71e4c0106e33f4bb1a4ce048d06a88f6c28d87f6363490",
+          "bytes": 5681900
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00004.jsonl.gz",
+          "records": 14022,
+          "sha256": "44a568fee5a04bfd2538cdc98459cb802d18fb9f2e4dccaf8f6f06d09818706a",
+          "bytes": 5675997
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00005.jsonl.gz",
+          "records": 14027,
+          "sha256": "b7c4e64be77e6130a678c67987a26e6a99487674a96650c4406b65947e335bfa",
+          "bytes": 5674650
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00006.jsonl.gz",
+          "records": 14006,
+          "sha256": "6de0e1e28d771526e1bfbfac60a3c3aa333f9cece8e999ce07b41774af991bc8",
+          "bytes": 5682242
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00007.jsonl.gz",
+          "records": 14037,
+          "sha256": "3dc8f76b9a5c320672cd0cd6f8094eb99b0d608d3f9d644dffabeafe05e2769c",
+          "bytes": 5670496
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00008.jsonl.gz",
+          "records": 14005,
+          "sha256": "098507189cab87b7ed836d9f2629d957b68fc44f55b641317e61f84901e6e1df",
+          "bytes": 5689045
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00009.jsonl.gz",
+          "records": 14017,
+          "sha256": "a522cd249f2c919663be4d32bab0456d9e782096a5b020df417129ba03dedcf0",
+          "bytes": 5682273
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00010.jsonl.gz",
+          "records": 14029,
+          "sha256": "4ae1ee2ac25fd2d652523832f087510c3f8241e5159a9c3e8f300f1b986de98c",
+          "bytes": 5677974
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00011.jsonl.gz",
+          "records": 14001,
+          "sha256": "4cf6bfcb6f8182acd8296d1e18553b3f6aba4a773e0a2571b08f33b925cc690d",
+          "bytes": 5687816
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00012.jsonl.gz",
+          "records": 14010,
+          "sha256": "3dcd0e02308943864a846700fe970e73113cd62978154f92e15f1f40ee2481bb",
+          "bytes": 5685314
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00013.jsonl.gz",
+          "records": 14018,
+          "sha256": "78ad9779ed0c59cb39750be88d527427822d33b4429b7c0a82d390e552800a92",
+          "bytes": 5681750
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00014.jsonl.gz",
+          "records": 14017,
+          "sha256": "7f9b9336bc31b123c920856fbc10b717b3bff86c8f348e83453ae22c8c2f56ff",
+          "bytes": 5681756
+        },
+        {
+          "path": "datasets/calochallenge2_calochallenge2/part-00015.jsonl.gz",
+          "records": 3753,
+          "sha256": "334ce2bd2004b4de3f2abdeda6c939204d9c4763be58daf62ed060969ded03fb",
+          "bytes": 1523712
+        }
+      ],
+      "uncompressed_sha256": "9bcabdb231be1e23738a33d0ef28efd63fca01228bf2a3fcf23d60b12f66a845"
+    },
+    {
+      "dataset_id": "tess_keck_rv",
+      "name": "TESS-Keck Survey measured transiting planet masses",
+      "batch": 7,
+      "candidate_id": "B7-TESS_KECK_RV",
+      "raw_rows_selected": 126,
+      "candidate_task_examples": 54,
+      "output_examples": 54,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 72,
+      "task_count": 1,
+      "split_groups": 49,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 54
+      },
+      "source_url": "https://doi.org/10.3847/1538-4365/ad4484",
+      "files": [
+        {
+          "path": "datasets/tess_keck_rv_tess_keck_rv/part-00001.jsonl.gz",
+          "records": 54,
+          "sha256": "40ad68b54e8776408fa2f5ea8c3599d3963157ecba7ed664caba71d921b8467f",
+          "bytes": 9620
+        }
+      ],
+      "uncompressed_sha256": "3ac3afc1b6112ed6d256137a0561b2a7c80894150d1d067f6112fd22de2f6459"
+    },
+    {
+      "dataset_id": "cornell_uscrop",
+      "name": "USCrop county corn yields",
+      "batch": 7,
+      "candidate_id": "B7-USCROP",
+      "raw_rows_selected": 124320,
+      "candidate_task_examples": 77477,
+      "output_examples": 77477,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 46843,
+      "task_count": 1,
+      "split_groups": 40,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 77477
+      },
+      "source_url": "https://ecommons.cornell.edu/entities/publication/867a510e-9a59-4466-9f56-1a3a432b200e",
+      "files": [
+        {
+          "path": "datasets/cornell_uscrop_uscrop/part-00001.jsonl.gz",
+          "records": 14583,
+          "sha256": "3c9ee6b3239426a34ae1fa2f8f61a1d591bc5c924efdbcd8f40c30ab2882a22e",
+          "bytes": 3887054
+        },
+        {
+          "path": "datasets/cornell_uscrop_uscrop/part-00002.jsonl.gz",
+          "records": 14580,
+          "sha256": "761d74d2ee3945341035a4aacf386d034e79113d8612cbb48dc9c5ac2027d6f6",
+          "bytes": 3899687
+        },
+        {
+          "path": "datasets/cornell_uscrop_uscrop/part-00003.jsonl.gz",
+          "records": 14580,
+          "sha256": "9d3e5f435ef3ba54eca0a1c762c3dad4413ca5456f9cdf6bb013a237eaaf0df0",
+          "bytes": 3896073
+        },
+        {
+          "path": "datasets/cornell_uscrop_uscrop/part-00004.jsonl.gz",
+          "records": 14581,
+          "sha256": "f115697cb2ab307cee8fe79fab61385785299d7ecfa93bc45384d66430ef06dc",
+          "bytes": 3894025
+        },
+        {
+          "path": "datasets/cornell_uscrop_uscrop/part-00005.jsonl.gz",
+          "records": 14580,
+          "sha256": "36be58ded5d1712f84b83205c5dde810a334a260b5f676c9663956c398338066",
+          "bytes": 3896350
+        },
+        {
+          "path": "datasets/cornell_uscrop_uscrop/part-00006.jsonl.gz",
+          "records": 4573,
+          "sha256": "d99b61551e922f7328dbac033835c6076b734907befc1188d42238c4e6750505",
+          "bytes": 1217401
+        }
+      ],
+      "uncompressed_sha256": "2e9f8600835f993066369955e8c906c354f2af3eca81931008fbf254b9dbc727"
+    },
+    {
+      "dataset_id": "mango_nir",
+      "name": "Intact mango near-infrared spectra and dry matter",
+      "batch": 7,
+      "candidate_id": "B7-MANGO",
+      "raw_rows_selected": 11691,
+      "candidate_task_examples": 11691,
+      "output_examples": 11691,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 0,
+      "task_count": 1,
+      "split_groups": 112,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "train": 7413,
+        "validation": 2830,
+        "test": 1448
+      },
+      "source_url": "https://data.mendeley.com/datasets/46htwnp833/2",
+      "files": [
+        {
+          "path": "datasets/mango_nir_mango/part-00001.jsonl.gz",
+          "records": 9590,
+          "sha256": "728b599e6097e2e0c4a103d50d78d1e51b4d75e226f1f1db48706aeb0040bb2b",
+          "bytes": 5135459
+        },
+        {
+          "path": "datasets/mango_nir_mango/part-00002.jsonl.gz",
+          "records": 2101,
+          "sha256": "4916b937e8b705892be75efd2f075871ea7f27c415b626174a5cd5e2ba880f67",
+          "bytes": 1119978
+        }
+      ],
+      "uncompressed_sha256": "047fb2b0d7be55425266c7d774dc1d60e0bd8b0b1f83b8f5ea5fc995dc444f4d"
+    },
+    {
+      "dataset_id": "worldbank_wdi",
+      "name": "World Development Indicators real GDP growth",
+      "batch": 7,
+      "candidate_id": "B7-WDI",
+      "raw_rows_selected": 17290,
+      "candidate_task_examples": 10577,
+      "output_examples": 10577,
+      "collapsed_duplicate_examples": 0,
+      "invalid_label_examples": 0,
+      "excluded_source_rows": 6713,
+      "task_count": 1,
+      "split_groups": 61,
+      "examples_with_null_input": 0,
+      "flagged_examples": 0,
+      "identical_input_different_label_groups": 0,
+      "cross_official_split_input_groups": 0,
+      "cross_official_split_entity_groups": 0,
+      "split_counts": {
+        "unassigned": 10577
+      },
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+      "files": [
+        {
+          "path": "datasets/worldbank_wdi_wdi/part-00001.jsonl.gz",
+          "records": 10577,
+          "sha256": "2820aef96bcac3d532ccf91308f0839cbc6bde2943ef43f338766a6df05b3dfd",
+          "bytes": 1381320
+        }
+      ],
+      "uncompressed_sha256": "58cc76c0329161f2b8c53f8754403c7c61a3c33fe006585cc1f6dde86f170f2b"
     }
   ],
-  "dataset_count": 55,
-  "task_count": 64,
-  "total_selected_source_rows": 23365977,
-  "total_examples": 2352736,
-  "collapsed_duplicate_examples": 19722,
+  "dataset_count": 64,
+  "task_count": 73,
+  "total_selected_source_rows": 25358044,
+  "total_examples": 2838975,
+  "collapsed_duplicate_examples": 23832,
   "invalid_label_examples": 53995,
   "training_performed": false,
   "splits_assigned": true,
   "prompt_language": "English",
   "local_only": false,
-  "updated_date": "2026-11-27",
-  "excluded_source_rows": 4860461,
+  "updated_date": "2026-12-01",
+  "excluded_source_rows": 4925172,
   "record_schema_version": "1.0.0",
   "batches": [
     {
@@ -2321,6 +2816,30 @@
         "summary": "splits/batch6/summary.json",
         "status": "proposed research partitions; source split fields remain unassigned"
       }
+    },
+    {
+      "batch": 7,
+      "datasets": 9,
+      "tasks": 9,
+      "examples": 486239,
+      "dataset_ids": [
+        "qm9",
+        "perovskite_db",
+        "paderborn_pmsm",
+        "omni2",
+        "calochallenge2",
+        "tess_keck_rv",
+        "cornell_uscrop",
+        "mango_nir",
+        "worldbank_wdi"
+      ],
+      "suggested_splits": {
+        "path": "splits/batch7/assignments.csv.gz",
+        "records": 486239,
+        "sha256": "32fb9e7e4a88822c46298d06b0d5acd7f0ef74c29291300db838cc2df3342322",
+        "summary": "splits/batch7/summary.json",
+        "status": "Jev research assignments, revision 2. Retains the mango cohorts; 10,000 energy-stratified CaloChallenge reference events are reserved for test and 90,000 enter training."
+      }
     }
   ],
   "numeric_precision": {
@@ -2336,8 +2855,8 @@
     "raw_files_changed": false
   },
   "distribution_format": "UTF-8 JSON Lines, gzip compressed, at most 100000 records per shard",
-  "source_release": "2.5.0",
-  "distribution_version": "2.5.0-github.1",
-  "split_policy": "Published partitions retained for CompLex, ASAP2, C-MAPSS and UJIIndoorLoc. Other sources use unassigned. Consult per-source metadata for dependencies and split guidance.",
+  "source_release": "2.6.0",
+  "distribution_version": "2.6.0-github.1",
+  "split_policy": "Source partitions are preserved where available, including the mango source cohorts and CaloChallenge training/reference files. Suggested research assignments for batches 5, 6 and 7 are in splits/. Consult the source-specific metadata.",
   "exclusion_count_note": "Source row exclusions only. Excluded engines/windows and unsampled temporal origins have separate source-specific counts; do not add these different units."
 }

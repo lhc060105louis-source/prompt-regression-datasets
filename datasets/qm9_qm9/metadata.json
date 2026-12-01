@@ -1,0 +1,189 @@
+{
+  "name": "QM9 equilibrium molecular dipole moments",
+  "dataset_id": "qm9",
+  "dataset_family": "gdb9_qm9",
+  "candidate_id": "B7-QM9",
+  "version": "2.6.0",
+  "source_url": "https://doi.org/10.6084/m9.figshare.c.978904.v5",
+  "source_citation": "Ramakrishnan R, Dral PO, Rupp M and von Lilienfeld OA. Quantum chemistry structures and properties of 134 kilo molecules. Scientific Data 1, 140022 (2014). doi:10.1038/sdata.2014.22.",
+  "license": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "https://figshare.com/articles/dataset/1057646"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/qm9/dsgdb9nsd.xyz.tar.bz2",
+      "url": "https://ndownloader.figshare.com/files/3195389",
+      "sha256": "3a63848ac80691bdb8d41834b575afad345b9300d7a2db0c38adb7f6eaa8360c",
+      "bytes": 86144227
+    },
+    {
+      "relativepath": "raw/qm9/uncharacterized.txt",
+      "url": "https://ndownloader.figshare.com/files/3195404",
+      "sha256": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+      "bytes": 486752
+    },
+    {
+      "relativepath": "raw/qm9/readme.txt",
+      "url": "https://ndownloader.figshare.com/files/3195392",
+      "sha256": "0ee83fc21faa9527ebe89fad0ce8f2bd2da1cbd35a3c7edc199f4ad21d31d97a",
+      "bytes": 5198
+    }
+  ],
+  "raw_rows_selected": 133885,
+  "excluded_source_rows": 3054,
+  "preparation": "One row per original XYZ geometry retained after the authors’ geometry-consistency exclusions. Atom sequence and Cartesian coordinates are preserved. The scalar is the calculated dipole magnitude from the second XYZ line, in the original Debye unit.",
+  "excluded_input_columns": [
+    "Mulliken partial charges",
+    "mu",
+    "other calculated properties",
+    "frequencies",
+    "SMILES",
+    "InChI",
+    "source_id"
+  ],
+  "split_guidance": "Group by molecular formula, keeping constitutional isomers together. For unseen-molecule evaluation jointly honor FreeSolv overlap metadata across sources when selecting splits.",
+  "cross_source_check": {
+    "reference_dataset": "freesolv",
+    "reference_uncompressed_sha256": "a206fc32f2eae54bfd8ce7745fa7baff6d3dd7213443e3d0db8c7e4bc5d4be6e",
+    "reference_records": 642,
+    "method": "Convert released FreeSolv SMILES to standard InChI with RDKit. Check both GDB9 and relaxed source InChIs exactly and without stereochemistry layers. Related sample IDs are provenance only.",
+    "rdkit_version": "2026.09.2",
+    "qm9_records_matching_without_stereo": 246,
+    "qm9_records_matching_exact_inchi": 242,
+    "distinct_related_freesolv_samples": 243
+  },
+  "quality_findings": [
+    "710 formula groups. Labels are electronic structure calculations for neutral small molecules."
+  ],
+  "tasks": {
+    "dipole_moment": {
+      "target_name": "magnitude of the molecular dipole moment",
+      "unit": "Debye",
+      "type": "continuous",
+      "instruction": "Estimate the B3LYP/6-31G(2df,p) dipole-moment magnitude of this isolated neutral molecule from its optimized equilibrium geometry.",
+      "field_description": "atoms lists each atom as [element symbol, x, y, z]. Cartesian coordinates are in angstroms. Return a nonnegative magnitude in Debye."
+    }
+  },
+  "source_version": "QM9 Figshare collection v5, geometry file v2",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "qm9",
+    "name": "QM9 equilibrium molecular dipole moments",
+    "batch": 7,
+    "candidate_id": "B7-QM9",
+    "raw_rows_selected": 133885,
+    "candidate_task_examples": 130831,
+    "output_examples": 130831,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 3054,
+    "task_count": 1,
+    "split_groups": 710,
+    "examples_with_null_input": 0,
+    "flagged_examples": 246,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 130831
+    },
+    "source_url": "https://doi.org/10.6084/m9.figshare.c.978904.v5",
+    "files": [
+      {
+        "path": "datasets/qm9_qm9/part-00001.jsonl.gz",
+        "records": 12167,
+        "sha256": "afcfad518c30669c113c109c6bcc47347dcb403480b251cdcac5f0130af3a952",
+        "bytes": 6368065
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00002.jsonl.gz",
+        "records": 12006,
+        "sha256": "6da8b9977751d8c0dff5ea4cd61c5c2394075c82ef8aa5d5e84dac8a792eafaf",
+        "bytes": 6405286
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00003.jsonl.gz",
+        "records": 11951,
+        "sha256": "e1df8eddcac60c0f44010f316b0c73ad6956a84cafa52e4ae5031095fdba5733",
+        "bytes": 6406067
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00004.jsonl.gz",
+        "records": 11670,
+        "sha256": "a2b9ef8a7382f327d72d1a8c442767170fb7232d61cdcac44fcc837c66ba9b90",
+        "bytes": 6494848
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00005.jsonl.gz",
+        "records": 11212,
+        "sha256": "b64bcb992377339bed35e1bc0b20c1de95f8fba38d68be8a59f03359f2456a67",
+        "bytes": 6623472
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00006.jsonl.gz",
+        "records": 11180,
+        "sha256": "c8d1f35376789bfa70d2359eb28884abffdf1ff874c85541ecb09ed51f286f15",
+        "bytes": 6583906
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00007.jsonl.gz",
+        "records": 11114,
+        "sha256": "102c103cf8d7492d8bd48dc370d316f43cf0ebe3598e47da7beb6a31718c3c24",
+        "bytes": 6615275
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00008.jsonl.gz",
+        "records": 10920,
+        "sha256": "6ec1f546a9364289f3d932887a7ea90d687321aac64b51b8a0ecf22bb8ea03e0",
+        "bytes": 6685279
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00009.jsonl.gz",
+        "records": 10681,
+        "sha256": "14e374a4e0204b23eb28f76ba1f4831a98d7c2e4df72a6a9f20bd9c0d02d119b",
+        "bytes": 6734495
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00010.jsonl.gz",
+        "records": 10707,
+        "sha256": "791f35d8ec212e7c549a9110453bd238401f0cac3b7c41f35eb4faa3249f997a",
+        "bytes": 6711837
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00011.jsonl.gz",
+        "records": 10784,
+        "sha256": "9ae8789c10ee46bdba7ede218a078dd601c36a862a18a0c2d2c8820c6df62683",
+        "bytes": 6679115
+      },
+      {
+        "path": "datasets/qm9_qm9/part-00012.jsonl.gz",
+        "records": 6439,
+        "sha256": "629c41d389f33244969c1fd04ca2dcc1f7c9c7e13742f954cd611efd64926e60",
+        "bytes": 3093018
+      }
+    ],
+    "uncompressed_sha256": "e1ad87ebb37ad67eaa75f20f379d0e64a93113b454e0549360041157bffb04b6"
+  },
+  "task_statistics": {
+    "dipole_moment": {
+      "prompt_chars_min": 586,
+      "prompt_chars_max": 1856,
+      "records": 130831,
+      "label_min": 0,
+      "label_max": 29.5564,
+      "label_mean": 2.67295286438,
+      "zero_labels": 45
+    }
+  },
+  "quality_flag_counts": {
+    "freesolv_constitution_overlap": 246
+  },
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

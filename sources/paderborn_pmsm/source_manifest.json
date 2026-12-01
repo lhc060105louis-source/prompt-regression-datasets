@@ -1,0 +1,20 @@
+{
+  "source_url": "https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature",
+  "version": "Electric Motor Temperature April 26, 2021 release (measures_v2.csv)",
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "scope": "Source measurements and this adapted dataset. Preserve attribution, adaptation notice and the applicable share-alike terms."
+  },
+  "citation": "Wilhelm Kirchgässner, Oliver Wallscheid and Joachim Böcker, Electric Motor Temperature, Paderborn University LEA. Kaggle, 2021. DOI: 10.34740/KAGGLE/DSV/2161054.",
+  "files": [
+    {
+      "relativepath": "raw/pmsm/electric-motor-temperature-v3.zip",
+      "url": "https://www.kaggle.com/api/v1/datasets/download/wkirgsn/electric-motor-temperature?datasetVersionNumber=3",
+      "sha256": "10e49e6220fa3c8a9d22c8bab8280ffe2d5e1e3380a6a18bcfc64ea2e8b56b92",
+      "bytes": 122212134
+    }
+  ],
+  "preparation": "See preprocessing/batch7 and per-dataset metadata.",
+  "raw_archives_included": false
+}

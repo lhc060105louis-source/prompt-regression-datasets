@@ -1,0 +1,139 @@
+{
+  "dataset_id": "cornell_uscrop",
+  "dataset_family": "cornell_uscrop_usda_county",
+  "name": "USCrop county corn yields",
+  "candidate_id": "B7-USCROP",
+  "source_url": "https://ecommons.cornell.edu/entities/publication/867a510e-9a59-4466-9f56-1a3a432b200e",
+  "version": "2.6.0",
+  "source_citation": "Joshua Fan, Junwen Bai, Zhiyun Li, Ariel Ortiz-Bobea and Carla Gomes. USCrop: County-level crop yield, weather, and soil data for the United States (1981–2020). Cornell eCommons, 2025. https://hdl.handle.net/1813/117262",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "data_license_evidence": "https://ecommons.cornell.edu/entities/publication/867a510e-9a59-4466-9f56-1a3a432b200e"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/cornell_uscrop/combined_dataset_weekly.npz",
+      "url": "https://ecommons.cornell.edu/server/api/core/bitstreams/8ada318e-3356-40d5-be29-2f02f7c8eb52/content",
+      "sha256": "f2d38c635ea88dcc972ac2cb857dcbdc81f488611be25b951d34f9c940a12882",
+      "bytes": 1113038922
+    },
+    {
+      "relativepath": "raw/cornell_uscrop/column_names.csv",
+      "url": "https://ecommons.cornell.edu/server/api/core/bitstreams/48ea206d-0f39-4eba-918a-dd25da5a17b5/content",
+      "sha256": "7ba01c1b50d44325f1510584d8205d683c7161e782cc743db93bcc3249b83feb",
+      "bytes": 9279
+    },
+    {
+      "relativepath": "raw/cornell_uscrop/README_USCrop.md",
+      "url": "https://ecommons.cornell.edu/server/api/core/bitstreams/fc3f219b-6f91-4e89-80e6-2b2819ad7115/content",
+      "sha256": "ff5ce731f783bf036e0d97d7b9683c6c0134e3cf738294030a34654276ec2c4e",
+      "bytes": 7745
+    }
+  ],
+  "raw_rows_selected": 124320,
+  "excluded_source_rows": 46843,
+  "preparation": "Select unique county-years with a positive finite USDA corn yield and complete NLDAS observations at source weeks 21 to 30. Source_refs use 1-based data.npy rows.",
+  "target_transform": "Published county corn yield on its source scale.",
+  "quality_findings": [
+    "The 124320 county-year rows contain 46342 missing and 501 zero corn targets. Zeros were excluded pending clarification; the cohort covers positive yields.",
+    "County summaries use fixed land-cover weighting and retrospective features. Source documentation and the USDA county table support the reported units; Story County, Iowa, has 192.3 in 2018 and 189.3 in 2019."
+  ],
+  "target_unit_evidence": "https://www.nass.usda.gov/Statistics_by_State/Iowa/Publications/Annual_Statistical_Bulletin/2020-Iowa-Annual-Bulletin.pdf",
+  "split_guidance": "Hold out complete target years. Suggested periods are 1981–2010, 2011–2015, and 2016–2020. Counties recur across periods. entity_id contains the county FIPS.",
+  "excluded_input_columns": [
+    "corn_yield",
+    "soybeans_yield"
+  ],
+  "tasks": {
+    "county_corn_yield": {
+      "target_name": "county corn grain yield",
+      "unit": "bushels per harvested acre",
+      "type": "continuous",
+      "instruction": "Estimate the annual corn grain yield for this U.S. county using the supplied growing-season observations through week 30.",
+      "field_description": "county_fips is the five-digit U.S. county code. harvest_year is the target year. Each array lists ten county-level weekly values from source week 21 through 30 in chronological order. air_temperature_k is air temperature two meters above ground in kelvin. surface_soil_water_kg_m2 is soil water content in the top 0–10 cm, in kilograms per square meter."
+    }
+  },
+  "source_version": "Cornell eCommons 2025-07-07",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "cornell_uscrop",
+    "name": "USCrop county corn yields",
+    "batch": 7,
+    "candidate_id": "B7-USCROP",
+    "raw_rows_selected": 124320,
+    "candidate_task_examples": 77477,
+    "output_examples": 77477,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 46843,
+    "task_count": 1,
+    "split_groups": 40,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 77477
+    },
+    "source_url": "https://ecommons.cornell.edu/entities/publication/867a510e-9a59-4466-9f56-1a3a432b200e",
+    "files": [
+      {
+        "path": "datasets/cornell_uscrop_uscrop/part-00001.jsonl.gz",
+        "records": 14583,
+        "sha256": "3c9ee6b3239426a34ae1fa2f8f61a1d591bc5c924efdbcd8f40c30ab2882a22e",
+        "bytes": 3887054
+      },
+      {
+        "path": "datasets/cornell_uscrop_uscrop/part-00002.jsonl.gz",
+        "records": 14580,
+        "sha256": "761d74d2ee3945341035a4aacf386d034e79113d8612cbb48dc9c5ac2027d6f6",
+        "bytes": 3899687
+      },
+      {
+        "path": "datasets/cornell_uscrop_uscrop/part-00003.jsonl.gz",
+        "records": 14580,
+        "sha256": "9d3e5f435ef3ba54eca0a1c762c3dad4413ca5456f9cdf6bb013a237eaaf0df0",
+        "bytes": 3896073
+      },
+      {
+        "path": "datasets/cornell_uscrop_uscrop/part-00004.jsonl.gz",
+        "records": 14581,
+        "sha256": "f115697cb2ab307cee8fe79fab61385785299d7ecfa93bc45384d66430ef06dc",
+        "bytes": 3894025
+      },
+      {
+        "path": "datasets/cornell_uscrop_uscrop/part-00005.jsonl.gz",
+        "records": 14580,
+        "sha256": "36be58ded5d1712f84b83205c5dde810a334a260b5f676c9663956c398338066",
+        "bytes": 3896350
+      },
+      {
+        "path": "datasets/cornell_uscrop_uscrop/part-00006.jsonl.gz",
+        "records": 4573,
+        "sha256": "d99b61551e922f7328dbac033835c6076b734907befc1188d42238c4e6750505",
+        "bytes": 1217401
+      }
+    ],
+    "uncompressed_sha256": "2e9f8600835f993066369955e8c906c354f2af3eca81931008fbf254b9dbc727"
+  },
+  "task_statistics": {
+    "county_corn_yield": {
+      "prompt_chars_min": 1059,
+      "prompt_chars_max": 1071,
+      "records": 77477,
+      "label_min": 4.5,
+      "label_max": 270.2,
+      "label_mean": 114.092205429,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

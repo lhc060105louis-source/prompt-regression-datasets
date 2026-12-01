@@ -1,0 +1,122 @@
+{
+  "name": "TESS-Keck Survey measured transiting planet masses",
+  "dataset_family": "tess_keck_survey",
+  "source_url": "https://doi.org/10.3847/1538-4365/ad4484",
+  "source_citation": "Polanski, A. S. et al. (2024). The TESS-Keck Survey. XX. 15 New TESS Planets and a Uniform RV Analysis of All Survey Targets. ApJS 272, 32. https://doi.org/10.3847/1538-4365/ad4484. MacDougall, M. G. et al. (2023). The TESS-Keck Survey. XV. Precise Properties of 108 TESS Planets and Their Host Stars. AJ 166, 33. https://doi.org/10.3847/1538-3881/acd557. Cross-check using the NASA Exoplanet Archive, operated by Caltech under contract with NASA, 2026-12-01; Christiansen et al. (2025), https://doi.org/10.3847/PSJ/ade3c2.",
+  "version": "2.6.0",
+  "license": {
+    "name": "CC BY 4.0 for original data from the two journal articles",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": [
+      "https://authors.library.caltech.edu/records/6fqxj-b7437",
+      "https://iopscience.iop.org/article/10.3847/1538-3881/acd557"
+    ],
+    "scope": "Inputs and targets from the two cited studies. The snapshot of catalogue identifiers, flags and published measurements only documents the cross-check. NASA Exoplanet Archive acknowledgement: https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/tks_planet_properties-final.csv",
+      "url": "https://raw.githubusercontent.com/mason-macdougall/tks_system_properties/438f14460ca2f58a82989362352f819ce5b9345e/tks_planet_properties-final.csv",
+      "bytes": 38723,
+      "sha256": "ee87ed74e1e9a092aad6349e0d4e4cc5b598a0f006b0c35826e29612b0451673"
+    },
+    {
+      "relativepath": "raw/tks_stellar_properties-final.csv",
+      "url": "https://raw.githubusercontent.com/mason-macdougall/tks_system_properties/438f14460ca2f58a82989362352f819ce5b9345e/tks_stellar_properties-final.csv",
+      "bytes": 29046,
+      "sha256": "7895b84d08dbca1202555464b4a2b04c2b9fdf7c23a74761d252fca0057b5a4f"
+    },
+    {
+      "relativepath": "raw/tks_table4.txt",
+      "url": "https://iopscience.iop.org/0067-0049/272/2/32/suppdata/apjsad4484t4_ascii.txt?doi=10.3847/1538-4365/ad4484",
+      "bytes": 16086,
+      "sha256": "d8aba7135664e818a3ca6109a2a7736c6d40400e671ed598bc22b5f2a960314d"
+    },
+    {
+      "relativepath": "raw/tks_ps_crosscheck.csv",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Ctic_id%2Ctran_flag%2Crv_flag%2Cpl_orbper%2Cpl_bmasse%2Cpl_bmassprov%2Cpl_bmasselim+from+ps+where+pl_refname+like+%27%252024ApJS..272...32P%25%27+order+by+pl_name&format=csv",
+      "bytes": 7805,
+      "sha256": "708f76010690bde21d31485ad645f3758a369423da416eaa4b9b11461a93ace6",
+      "snapshot_gzip": "preprocessing/batch7/snapshots/tks_ps_crosscheck.csv.gz"
+    }
+  ],
+  "raw_rows_selected": 126,
+  "excluded_source_rows": 72,
+  "selection_counts": {
+    "published_signals": 126,
+    "below_three_sigma_cut": 31,
+    "without_unique_archive_match": 9,
+    "absent_from_transit_study": 1,
+    "limit_or_minimum_mass": 31
+  },
+  "host_count": 49,
+  "preparation": "Join the published TOI to its photometric solution and the TIC to the host. Select a positive RV true mass whose central estimate exceeds or equals three times its larger one-sided quoted error. Exclude limits. Match the same paper in the NASA PS table on TIC, transit/RV flags, a period within 0.5%, exact mass and a non-limit true-mass flag. Keep the published uncertainties outside the prompt.",
+  "quality_findings": [
+    "The target is an RV-inferred mass and the three features alone cannot recover it exactly. Stellar mass also informs the RV inference. The signal cut and a requirement for RV follow-up select a restricted sample."
+  ],
+  "split_guidance": "Keep all planets around the same TIC host in one group.",
+  "tasks": {
+    "planet_mass": {
+      "target_name": "radial-velocity-inferred mass of a transiting planet",
+      "unit": "Earth masses",
+      "type": "continuous",
+      "instruction": "Estimate the mass of this transiting exoplanet from its transit properties and the mass of its host star.",
+      "field_description": "transit_period_days is the measured orbital period in days. planet_radius_earth_radii is the transit-derived planet radius in units of Earth's radius. host_mass_solar_masses is the estimated stellar mass in units of the Sun's mass."
+    }
+  },
+  "dataset_id": "tess_keck_rv",
+  "candidate_id": "B7-TESS_KECK_RV",
+  "target_transform": "none_applied",
+  "source_version": "MacDougall final repository 438f144; Polanski journal Table 4; 2026-12-01 archive cross-check",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "tess_keck_rv",
+    "name": "TESS-Keck Survey measured transiting planet masses",
+    "batch": 7,
+    "candidate_id": "B7-TESS_KECK_RV",
+    "raw_rows_selected": 126,
+    "candidate_task_examples": 54,
+    "output_examples": 54,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 72,
+    "task_count": 1,
+    "split_groups": 49,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 54
+    },
+    "source_url": "https://doi.org/10.3847/1538-4365/ad4484",
+    "files": [
+      {
+        "path": "datasets/tess_keck_rv_tess_keck_rv/part-00001.jsonl.gz",
+        "records": 54,
+        "sha256": "40ad68b54e8776408fa2f5ea8c3599d3963157ecba7ed664caba71d921b8467f",
+        "bytes": 9620
+      }
+    ],
+    "uncompressed_sha256": "3ac3afc1b6112ed6d256137a0561b2a7c80894150d1d067f6112fd22de2f6459"
+  },
+  "task_statistics": {
+    "planet_mass": {
+      "prompt_chars_min": 673,
+      "prompt_chars_max": 676,
+      "records": 54,
+      "label_min": 2.44,
+      "label_max": 1767,
+      "label_mean": 76.3948148148,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

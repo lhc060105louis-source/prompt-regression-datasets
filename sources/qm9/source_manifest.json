@@ -1,0 +1,32 @@
+{
+  "source_url": "https://doi.org/10.6084/m9.figshare.c.978904.v5",
+  "version": "QM9 Figshare collection v5, geometry file v2",
+  "license": {
+    "name": "CC0 1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "https://figshare.com/articles/dataset/1057646"
+  },
+  "citation": "Ramakrishnan R, Dral PO, Rupp M and von Lilienfeld OA. Quantum chemistry structures and properties of 134 kilo molecules. Scientific Data 1, 140022 (2014). doi:10.1038/sdata.2014.22.",
+  "files": [
+    {
+      "relativepath": "raw/qm9/dsgdb9nsd.xyz.tar.bz2",
+      "url": "https://ndownloader.figshare.com/files/3195389",
+      "sha256": "3a63848ac80691bdb8d41834b575afad345b9300d7a2db0c38adb7f6eaa8360c",
+      "bytes": 86144227
+    },
+    {
+      "relativepath": "raw/qm9/uncharacterized.txt",
+      "url": "https://ndownloader.figshare.com/files/3195404",
+      "sha256": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+      "bytes": 486752
+    },
+    {
+      "relativepath": "raw/qm9/readme.txt",
+      "url": "https://ndownloader.figshare.com/files/3195392",
+      "sha256": "0ee83fc21faa9527ebe89fad0ce8f2bd2da1cbd35a3c7edc199f4ad21d31d97a",
+      "bytes": 5198
+    }
+  ],
+  "preparation": "See preprocessing/batch7 and per-dataset metadata.",
+  "raw_archives_included": false
+}

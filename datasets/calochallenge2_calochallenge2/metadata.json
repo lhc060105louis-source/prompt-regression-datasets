@@ -1,0 +1,184 @@
+{
+  "name": "CaloChallenge Dataset 2 electron energy reconstruction",
+  "dataset_family": "calochallenge_geant4",
+  "source_url": "https://zenodo.org/records/6366271",
+  "source_citation": "Faucci Giannelli, M., Kasieczka, G., Krause, C., Nachman, B., Salamani, D., Shih, D., and Zaborowska, A. (2022). Fast Calorimeter Simulation Challenge 2022 – Dataset 2 (v1). https://doi.org/10.5281/zenodo.6366271",
+  "version": "2.6.0",
+  "source_files": [
+    {
+      "relativepath": "raw/dataset_2_1.hdf5",
+      "url": "https://zenodo.org/records/6366271/files/dataset_2_1.hdf5?download=1",
+      "bytes": 1356475617,
+      "sha256": "22bf0cac898be609f3cf3904612f74faf212ea7ecec01d36c580755d0efc5614"
+    },
+    {
+      "relativepath": "raw/dataset_2_2.hdf5",
+      "url": "https://zenodo.org/records/6366271/files/dataset_2_2.hdf5?download=1",
+      "bytes": 1366708391,
+      "sha256": "7561885bda9e2cfa2b0464d7ba779cd4066d89e91ce6105d73441254481e5f3a"
+    }
+  ],
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "https://zenodo.org/records/6366271"
+  },
+  "raw_rows_selected": 200000,
+  "preparation": "Read both official files and verify their published MD5 sums. Restore each GEANT4 shower to (45,16,9) and sum 144 active sensor cells per layer in float64. Keep absolute deposited energies and the original incident energy.",
+  "split_guidance": "The source split records the publisher's training and reference files. For Jev, use the batch 7 assignments: the first file supplies training and validation. From the reference file retain 1,000 showers in each of ten incident-energy deciles for testing and move 90,000 to training.",
+  "quality_findings": [
+    "This energy-reconstruction task reverses the original generative challenge. Incident energies are sampled log-uniformly between 1 GeV and 1 TeV."
+  ],
+  "excluded_input_columns": [
+    "incident_energies"
+  ],
+  "tasks": {
+    "incident_electron_energy": {
+      "target_name": "incident electron energy",
+      "unit": "MeV",
+      "type": "continuous",
+      "instruction": "Estimate the incoming electron energy from a simulated shower in the CaloChallenge Dataset 2 silicon–tungsten sampling calorimeter.",
+      "field_description": "layer_deposits_mev lists 45 absolute energies deposited in the active silicon layers, in MeV, ordered from the front to the back of the detector."
+    }
+  },
+  "dataset_id": "calochallenge2",
+  "candidate_id": "B7-CALOCHALLENGE2",
+  "target_transform": "none_applied",
+  "source_version": "Zenodo 6366271 v1, 2022-03-17",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "calochallenge2",
+    "name": "CaloChallenge Dataset 2 electron energy reconstruction",
+    "batch": 7,
+    "candidate_id": "B7-CALOCHALLENGE2",
+    "raw_rows_selected": 200000,
+    "candidate_task_examples": 200000,
+    "output_examples": 200000,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 0,
+    "task_count": 1,
+    "split_groups": 200000,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "train": 100000,
+      "test": 100000
+    },
+    "source_url": "https://zenodo.org/records/6366271",
+    "files": [
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00001.jsonl.gz",
+        "records": 14039,
+        "sha256": "4ce2cdc46eb59201e0a362d690adb5ab30b80951702ddaccf9c4c7a4e72a78e4",
+        "bytes": 5673422
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00002.jsonl.gz",
+        "records": 14015,
+        "sha256": "ec26cdc27b858c85c16c8e4b9ce2813c3439061f711fd907e976687f8f547287",
+        "bytes": 5679146
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00003.jsonl.gz",
+        "records": 14004,
+        "sha256": "e48e7547296083856a71e4c0106e33f4bb1a4ce048d06a88f6c28d87f6363490",
+        "bytes": 5681900
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00004.jsonl.gz",
+        "records": 14022,
+        "sha256": "44a568fee5a04bfd2538cdc98459cb802d18fb9f2e4dccaf8f6f06d09818706a",
+        "bytes": 5675997
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00005.jsonl.gz",
+        "records": 14027,
+        "sha256": "b7c4e64be77e6130a678c67987a26e6a99487674a96650c4406b65947e335bfa",
+        "bytes": 5674650
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00006.jsonl.gz",
+        "records": 14006,
+        "sha256": "6de0e1e28d771526e1bfbfac60a3c3aa333f9cece8e999ce07b41774af991bc8",
+        "bytes": 5682242
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00007.jsonl.gz",
+        "records": 14037,
+        "sha256": "3dc8f76b9a5c320672cd0cd6f8094eb99b0d608d3f9d644dffabeafe05e2769c",
+        "bytes": 5670496
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00008.jsonl.gz",
+        "records": 14005,
+        "sha256": "098507189cab87b7ed836d9f2629d957b68fc44f55b641317e61f84901e6e1df",
+        "bytes": 5689045
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00009.jsonl.gz",
+        "records": 14017,
+        "sha256": "a522cd249f2c919663be4d32bab0456d9e782096a5b020df417129ba03dedcf0",
+        "bytes": 5682273
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00010.jsonl.gz",
+        "records": 14029,
+        "sha256": "4ae1ee2ac25fd2d652523832f087510c3f8241e5159a9c3e8f300f1b986de98c",
+        "bytes": 5677974
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00011.jsonl.gz",
+        "records": 14001,
+        "sha256": "4cf6bfcb6f8182acd8296d1e18553b3f6aba4a773e0a2571b08f33b925cc690d",
+        "bytes": 5687816
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00012.jsonl.gz",
+        "records": 14010,
+        "sha256": "3dcd0e02308943864a846700fe970e73113cd62978154f92e15f1f40ee2481bb",
+        "bytes": 5685314
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00013.jsonl.gz",
+        "records": 14018,
+        "sha256": "78ad9779ed0c59cb39750be88d527427822d33b4429b7c0a82d390e552800a92",
+        "bytes": 5681750
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00014.jsonl.gz",
+        "records": 14017,
+        "sha256": "7f9b9336bc31b123c920856fbc10b717b3bff86c8f348e83453ae22c8c2f56ff",
+        "bytes": 5681756
+      },
+      {
+        "path": "datasets/calochallenge2_calochallenge2/part-00015.jsonl.gz",
+        "records": 3753,
+        "sha256": "334ce2bd2004b4de3f2abdeda6c939204d9c4763be58daf62ed060969ded03fb",
+        "bytes": 1523712
+      }
+    ],
+    "uncompressed_sha256": "9bcabdb231be1e23738a33d0ef28efd63fca01228bf2a3fcf23d60b12f66a845"
+  },
+  "task_statistics": {
+    "incident_electron_energy": {
+      "prompt_chars_min": 614,
+      "prompt_chars_max": 1137,
+      "records": 200000,
+      "label_min": 1000.54698771,
+      "label_max": 999929.15259,
+      "label_mean": 144699.946122,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

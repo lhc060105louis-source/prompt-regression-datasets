@@ -1,0 +1,19 @@
+{
+  "source_url": "https://zenodo.org/records/5837035",
+  "version": "Archive v1.0.1, January 2022",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "citation": "Jacobsson TJ et al. The Perovskite Database (Archive), v1.0.1, doi:10.5281/zenodo.5837035. An open-access database and analysis tool for perovskite solar cells based on the FAIR data principles, Nature Energy 7, 107–115 (2022), doi:10.1038/s41560-021-00941-3.",
+  "files": [
+    {
+      "relativepath": "raw/perovskite/perovskitedatabase_data-v1.0.1.zip",
+      "url": "https://zenodo.org/api/records/5837035/files/Jesperkemist%2Fperovskitedatabase_data-v1.0.1.zip/content",
+      "sha256": "4de4e9756bad9c9ba7407fe621345666fad79b3bb6bbe24396495f7f490ceae4",
+      "bytes": 3317874
+    }
+  ],
+  "preparation": "See preprocessing/batch7 and per-dataset metadata.",
+  "raw_archives_included": false
+}

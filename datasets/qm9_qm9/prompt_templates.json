@@ -1,0 +1,9 @@
+{
+  "dipole_moment": {
+    "target_name": "magnitude of the molecular dipole moment",
+    "unit": "Debye",
+    "type": "continuous",
+    "instruction": "Estimate the B3LYP/6-31G(2df,p) dipole-moment magnitude of this isolated neutral molecule from its optimized equilibrium geometry.",
+    "field_description": "atoms lists each atom as [element symbol, x, y, z]. Cartesian coordinates are in angstroms. Return a nonnegative magnitude in Debye."
+  }
+}

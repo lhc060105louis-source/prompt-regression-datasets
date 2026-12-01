@@ -77,3 +77,17 @@
 | [Professional Dota 2 match time remaining at minute ten](https://zenodo.org/records/23166182) | dota2_pro | 90,530 | 1 | [Files](../datasets/dota2_pro_dota) |
 | [Super Mario Maker future course clear rate (SMMnet)](https://www.kaggle.com/datasets/leomauro/smmnet) | smmnet | 2,677 | 1 | [Files](../datasets/smmnet_mario) |
 | [SkillCraft1 StarCraft II replay actions per minute](https://archive.ics.uci.edu/dataset/272/skillcraft1+master+table+dataset) | uci_272 | 3,336 | 1 | [Files](../datasets/uci_272_starcraft) |
+
+## Release 2.6.0 additions
+
+| Source | Dataset ID | Examples | Tasks | Data |
+|---|---|---:|---:|---|
+| [QM9 equilibrium molecular dipole moments](https://doi.org/10.6084/m9.figshare.c.978904.v5) | qm9 | 130,831 | 1 | [Files](../datasets/qm9_qm9) |
+| [Perovskite Database reverse-scan device efficiency](https://zenodo.org/records/5837035) | perovskite_db | 33,800 | 1 | [Files](../datasets/perovskite_db_perovskite) |
+| [Paderborn PMSM rotor magnet temperature](https://www.kaggle.com/datasets/wkirgsn/electric-motor-temperature) | paderborn_pmsm | 11,061 | 1 | [Files](../datasets/paderborn_pmsm_pmsm) |
+| [OMNI 2 near-Earth solar-wind speed six hours ahead](https://omniweb.gsfc.nasa.gov/html/ow_data.html) | omni2 | 10,748 | 1 | [Files](../datasets/omni2_omni2) |
+| [CaloChallenge Dataset 2 electron energy reconstruction](https://zenodo.org/records/6366271) | calochallenge2 | 200,000 | 1 | [Files](../datasets/calochallenge2_calochallenge2) |
+| [TESS-Keck Survey measured transiting planet masses](https://doi.org/10.3847/1538-4365/ad4484) | tess_keck_rv | 54 | 1 | [Files](../datasets/tess_keck_rv_tess_keck_rv) |
+| [USCrop county corn yields](https://ecommons.cornell.edu/entities/publication/867a510e-9a59-4466-9f56-1a3a432b200e) | cornell_uscrop | 77,477 | 1 | [Files](../datasets/cornell_uscrop_uscrop) |
+| [Intact mango near-infrared spectra and dry matter](https://data.mendeley.com/datasets/46htwnp833/2) | mango_nir | 11,691 | 1 | [Files](../datasets/mango_nir_mango) |
+| [World Development Indicators real GDP growth](https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG) | worldbank_wdi | 10,577 | 1 | [Files](../datasets/worldbank_wdi_wdi) |

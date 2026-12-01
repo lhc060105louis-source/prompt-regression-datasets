@@ -1,0 +1,9 @@
+{
+  "reverse_scan_efficiency": {
+    "target_name": "reported reverse-scan power conversion efficiency",
+    "unit": "percent",
+    "type": "continuous",
+    "instruction": "Estimate the reported reverse current-voltage scan power conversion efficiency of this perovskite solar cell under AM 1.5 illumination at 100 mW/cm². The selected cohort has positive reported efficiencies.",
+    "field_description": "layer_stack gives the ordered device layers. architecture is the device architecture code (nip or pin where supplied); perovskite_composition and deposition_procedure preserve the reported absorber composition and fabrication description."
+  }
+}

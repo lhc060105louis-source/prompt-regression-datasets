@@ -1,0 +1,9 @@
+{
+  "next_year_real_gdp_growth": {
+    "target_name": "annual real GDP growth",
+    "unit": "percent",
+    "type": "continuous",
+    "instruction": "Estimate this economy's real GDP growth rate for the target year from its three previous annual growth rates in this World Bank data vintage.",
+    "field_description": "economy is the reporting economy. target_year is the calendar year to estimate. previous_three_annual_growth_pct lists annual real GDP growth in percent, from target_year minus three to target_year minus one."
+  }
+}

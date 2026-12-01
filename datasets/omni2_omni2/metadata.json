@@ -1,0 +1,193 @@
+{
+  "name": "OMNI 2 near-Earth solar-wind speed six hours ahead",
+  "dataset_family": "nasa_omni_solar_wind",
+  "source_url": "https://omniweb.gsfc.nasa.gov/html/ow_data.html",
+  "source_citation": "Papitashvili, N. E. and King, J. H. (2020). OMNI Hourly Data Set. NASA SPDF. https://doi.org/10.48322/1shr-ht18. Accessed 2026-11-27. We acknowledge the contributing experiment teams and the creators of OMNI at NASA/GSFC.",
+  "version": "2.6.0",
+  "license": {
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": "https://spase-metadata.org/NASA/NumericalData/OMNI/PT1H"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/omni2_2010.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2010.dat",
+      "bytes": 2873280,
+      "sha256": "5a70010684b553f740b95b31fb56d6ab99b0d545c6f02b11dd84141bbd8b60cb"
+    },
+    {
+      "relativepath": "raw/omni2_2011.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2011.dat",
+      "bytes": 2873280,
+      "sha256": "9a93c0e8b563a8ca6ae9c76448d2140ad00574ef65abc7a6504fdad1c3a196ce"
+    },
+    {
+      "relativepath": "raw/omni2_2012.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2012.dat",
+      "bytes": 2881152,
+      "sha256": "342612e8ed98fcc5952e4f33e3de92c657d6682728722716d68930b981f87faf"
+    },
+    {
+      "relativepath": "raw/omni2_2013.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2013.dat",
+      "bytes": 2873280,
+      "sha256": "46db595b661833960638cb1c44a9c90df55769907bdf1473ad5d9feb68e3d0d9"
+    },
+    {
+      "relativepath": "raw/omni2_2014.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2014.dat",
+      "bytes": 2873280,
+      "sha256": "8078580877128e53904084bf22cd712b347deb33c8db5133876baa19be2f57c0"
+    },
+    {
+      "relativepath": "raw/omni2_2015.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2015.dat",
+      "bytes": 2873280,
+      "sha256": "aaa291634e011715066ddcf59028e4db16d92495ebca88e4ac034edd1f0f4b19"
+    },
+    {
+      "relativepath": "raw/omni2_2016.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2016.dat",
+      "bytes": 2881152,
+      "sha256": "9a2be4f3e975ff307fcfcca5fc1a5d4cb9f04942a0aae47d9c3529303b51c51e"
+    },
+    {
+      "relativepath": "raw/omni2_2017.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2017.dat",
+      "bytes": 2873280,
+      "sha256": "b53494bc4fa719da1a5e6914c93307d2c9cfa1fa77abb3883e5925bfc9e0b3bc"
+    },
+    {
+      "relativepath": "raw/omni2_2018.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2018.dat",
+      "bytes": 2873280,
+      "sha256": "2f4b43cc5106d856a4765581eaf277f10506c002d72d927b21eca85776ae0b04"
+    },
+    {
+      "relativepath": "raw/omni2_2019.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2019.dat",
+      "bytes": 2873280,
+      "sha256": "8f4e57f313687b4fb86865dbb2df06adf414c7e496b99893b86013d91744b48e"
+    },
+    {
+      "relativepath": "raw/omni2_2020.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2020.dat",
+      "bytes": 2881152,
+      "sha256": "11c2de98f1fd1ebe0156ca36c439fd4063d28c95e3706ec8752e7f59eea41700"
+    },
+    {
+      "relativepath": "raw/omni2_2021.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2021.dat",
+      "bytes": 2873280,
+      "sha256": "c7a68a97abddd6842f26225b6ac5761cdb2f375aca2b5f53b752f7158ed2f211"
+    },
+    {
+      "relativepath": "raw/omni2_2022.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2022.dat",
+      "bytes": 2873280,
+      "sha256": "413ac4895d24cab0af4861710c437f12efab44f3cd6c814a614815fa0f2c8d88"
+    },
+    {
+      "relativepath": "raw/omni2_2023.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2023.dat",
+      "bytes": 2873280,
+      "sha256": "df74e09c22b126841835c0add8c46933b93118c33a1978f7e977f9488cf7d743"
+    },
+    {
+      "relativepath": "raw/omni2_2024.dat",
+      "url": "https://spdf.gsfc.nasa.gov/pub/data/omni/low_res_omni/omni2_2024.dat",
+      "bytes": 2881152,
+      "sha256": "41f3b5891ce3f1220719d5c1ea808f3014f28a1704557d3363eefb5ee7c249b1"
+    }
+  ],
+  "raw_rows_selected": 131496,
+  "source_blocks_considered": 10958,
+  "blocks_excluded": 210,
+  "windows_per_year": {
+    "2010": 715,
+    "2011": 718,
+    "2012": 722,
+    "2013": 730,
+    "2014": 701,
+    "2015": 727,
+    "2016": 729,
+    "2017": 728,
+    "2018": 729,
+    "2019": 719,
+    "2020": 730,
+    "2021": 689,
+    "2022": 718,
+    "2023": 698,
+    "2024": 695
+  },
+  "preparation": "Partition each UTC year into fixed 12-hour blocks. Use the first six hourly averages and the last hour's flow speed. Exclude an incomplete observation or target. Validate every year/day/hour field before grouping. Excluded counts refer to blocks; original rows represent hours.",
+  "quality_findings": [
+    "OMNI observations are definitive, retrospectively time-shifted and combined across spacecraft. Validation measures archived-data forecasting."
+  ],
+  "split_guidance": "Use 2010–2020 for training, 2021–2022 for validation and 2023–2024 for testing, with no raw hours shared between examples.",
+  "tasks": {
+    "solar_wind_speed_6h": {
+      "target_name": "near-Earth solar-wind bulk speed six hours ahead",
+      "unit": "km/s",
+      "type": "continuous",
+      "instruction": "Predict the hourly mean near-Earth solar-wind bulk speed six hours after the last input hour.",
+      "field_description": "hourly_history lists six consecutive hourly measurements, oldest first. Each row gives average magnetic-field magnitude in nT, proton density in particles/cm^3, and bulk speed in km/s, in that order."
+    }
+  },
+  "dataset_id": "omni2",
+  "candidate_id": "B7-OMNI2",
+  "target_transform": "none_applied",
+  "source_version": "OMNI 2 hourly ASCII, 2010 through 2024 inclusive; 2026-11-27 snapshot",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "omni2",
+    "name": "OMNI 2 near-Earth solar-wind speed six hours ahead",
+    "batch": 7,
+    "candidate_id": "B7-OMNI2",
+    "raw_rows_selected": 131496,
+    "candidate_task_examples": 10748,
+    "output_examples": 10748,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 0,
+    "task_count": 1,
+    "split_groups": 10748,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 10748
+    },
+    "source_url": "https://omniweb.gsfc.nasa.gov/html/ow_data.html",
+    "files": [
+      {
+        "path": "datasets/omni2_omni2/part-00001.jsonl.gz",
+        "records": 10748,
+        "sha256": "8c197435bb0803855fcb936ba127bde5b45f36d5a3d5f59afa9149ce2e5b8895",
+        "bytes": 1517221
+      }
+    ],
+    "uncompressed_sha256": "31392b9ca64db9326698a5cd686b4ecb8273ebcde774fdfb2f4fb6e4345e1e0d"
+  },
+  "task_statistics": {
+    "solar_wind_speed_6h": {
+      "prompt_chars_min": 608,
+      "prompt_chars_max": 634,
+      "records": 10748,
+      "label_min": 249,
+      "label_max": 882,
+      "label_mean": 415.346855229,
+      "zero_labels": 0
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

@@ -95,3 +95,15 @@ Return only one numeric prediction for the target.
 - [Professional Dota 2 match time remaining at minute ten](../datasets/dota2_pro_dota/preview.jsonl)
 - [Super Mario Maker future course clear rate (SMMnet)](../datasets/smmnet_mario/preview.jsonl)
 - [SkillCraft1 StarCraft II replay actions per minute](../datasets/uci_272_starcraft/preview.jsonl)
+
+## Release 2.6.0 previews
+
+- [QM9 equilibrium molecular dipole moments](../datasets/qm9_qm9/preview.jsonl)
+- [Perovskite Database reverse-scan device efficiency](../datasets/perovskite_db_perovskite/preview.jsonl)
+- [Paderborn PMSM rotor magnet temperature](../datasets/paderborn_pmsm_pmsm/preview.jsonl)
+- [OMNI 2 near-Earth solar-wind speed six hours ahead](../datasets/omni2_omni2/preview.jsonl)
+- [CaloChallenge Dataset 2 electron energy reconstruction](../datasets/calochallenge2_calochallenge2/preview.jsonl)
+- [TESS-Keck Survey measured transiting planet masses](../datasets/tess_keck_rv_tess_keck_rv/preview.jsonl)
+- [USCrop county corn yields](../datasets/cornell_uscrop_uscrop/preview.jsonl)
+- [Intact mango near-infrared spectra and dry matter](../datasets/mango_nir_mango/preview.jsonl)
+- [World Development Indicators real GDP growth](../datasets/worldbank_wdi_wdi/preview.jsonl)

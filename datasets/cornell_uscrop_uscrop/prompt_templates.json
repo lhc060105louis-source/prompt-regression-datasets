@@ -1,0 +1,9 @@
+{
+  "county_corn_yield": {
+    "target_name": "county corn grain yield",
+    "unit": "bushels per harvested acre",
+    "type": "continuous",
+    "instruction": "Estimate the annual corn grain yield for this U.S. county using the supplied growing-season observations through week 30.",
+    "field_description": "county_fips is the five-digit U.S. county code. harvest_year is the target year. Each array lists ten county-level weekly values from source week 21 through 30 in chronological order. air_temperature_k is air temperature two meters above ground in kelvin. surface_soil_water_kg_m2 is soil water content in the top 0–10 cm, in kilograms per square meter."
+  }
+}

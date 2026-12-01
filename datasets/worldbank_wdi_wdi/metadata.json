@@ -1,0 +1,99 @@
+{
+  "dataset_id": "worldbank_wdi",
+  "dataset_family": "world_bank_world_development_indicators",
+  "name": "World Development Indicators real GDP growth",
+  "candidate_id": "B7-WDI",
+  "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+  "version": "2.6.0",
+  "source_citation": "World Bank, World Development Indicators, GDP growth (annual %), NY.GDP.MKTP.KD.ZG. Sources: official national accounts, OECD, and World Bank estimates.",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "data_license_evidence": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG"
+  },
+  "source_files": [
+    {
+      "relativepath": "raw/worldbank_wdi/growth_1960_2024.json",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?source=2&date=1960:2024&format=json&per_page=20000",
+      "sha256": "5b0f273fe38911276f1f8a48a46bf25840478290c0c2b4a2911b3434adbb74df",
+      "bytes": 3762097,
+      "snapshot_gzip": "sources/worldbank_wdi/snapshot/growth_1960_2024.json.gz"
+    },
+    {
+      "relativepath": "raw/worldbank_wdi/countries.json",
+      "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+      "sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+      "bytes": 113954,
+      "snapshot_gzip": "sources/worldbank_wdi/snapshot/countries.json.gz"
+    }
+  ],
+  "raw_rows_selected": 17290,
+  "excluded_source_rows": 6713,
+  "target_transform": "Published annual percentage growth in real GDP at market prices.",
+  "preparation": "For each non-aggregate economy require three consecutive previous yearly growth rates and a finite target-year rate in the same fixed snapshot. Source row numbers refer to 1-based positions within the data array (second outer JSON element).",
+  "split_guidance": "Hold out complete target years across economies. Suggested ranges are 1964–2014, 2015–2019 and 2020–2024. The same economies appear across periods.",
+  "quality_findings": [
+    "Historical values may be revised; the dataset is suitable for retrospective forecast comparisons using this frozen vintage. Overlapping annual histories are expected. The 214 qualifying economies exclude aggregate regions and income groups."
+  ],
+  "tasks": {
+    "next_year_real_gdp_growth": {
+      "target_name": "annual real GDP growth",
+      "unit": "percent",
+      "type": "continuous",
+      "instruction": "Estimate this economy's real GDP growth rate for the target year from its three previous annual growth rates in this World Bank data vintage.",
+      "field_description": "economy is the reporting economy. target_year is the calendar year to estimate. previous_three_annual_growth_pct lists annual real GDP growth in percent, from target_year minus three to target_year minus one."
+    }
+  },
+  "source_version": "WDI 2026-11-11, target years through 2024",
+  "record_schema_version": "1.0.0",
+  "stats": {
+    "dataset_id": "worldbank_wdi",
+    "name": "World Development Indicators real GDP growth",
+    "batch": 7,
+    "candidate_id": "B7-WDI",
+    "raw_rows_selected": 17290,
+    "candidate_task_examples": 10577,
+    "output_examples": 10577,
+    "collapsed_duplicate_examples": 0,
+    "invalid_label_examples": 0,
+    "excluded_source_rows": 6713,
+    "task_count": 1,
+    "split_groups": 61,
+    "examples_with_null_input": 0,
+    "flagged_examples": 0,
+    "identical_input_different_label_groups": 0,
+    "cross_official_split_input_groups": 0,
+    "cross_official_split_entity_groups": 0,
+    "split_counts": {
+      "unassigned": 10577
+    },
+    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+    "files": [
+      {
+        "path": "datasets/worldbank_wdi_wdi/part-00001.jsonl.gz",
+        "records": 10577,
+        "sha256": "2820aef96bcac3d532ccf91308f0839cbc6bde2943ef43f338766a6df05b3dfd",
+        "bytes": 1381320
+      }
+    ],
+    "uncompressed_sha256": "58cc76c0329161f2b8c53f8754403c7c61a3c33fe006585cc1f6dde86f170f2b"
+  },
+  "task_statistics": {
+    "next_year_real_gdp_growth": {
+      "prompt_chars_min": 640,
+      "prompt_chars_max": 698,
+      "records": 10577,
+      "label_min": -64.0471069735,
+      "label_max": 149.972963488,
+      "label_mean": 3.61341686523,
+      "zero_labels": 12
+    }
+  },
+  "quality_flag_counts": {},
+  "numeric_precision": {
+    "id": "significant_digits_12_v1",
+    "relative_error_bound": 5.01e-12
+  },
+  "deduplication_rule": "Same task, normalized input, normalized label AND official split; preserve all source_refs. Across-split copies retained and flagged, same-input dependencies unioned. Different labels retained.",
+  "sample_id_rule": "sha256([task_id,input_hash,label,split]) first 24 hex; official split included to preserve split occurrences."
+}

@@ -1,0 +1,26 @@
+{
+  "source_url": "https://zenodo.org/records/6366271",
+  "version": "Zenodo 6366271 v1, 2022-03-17",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "evidence": "https://zenodo.org/records/6366271"
+  },
+  "citation": "Faucci Giannelli, M., Kasieczka, G., Krause, C., Nachman, B., Salamani, D., Shih, D., and Zaborowska, A. (2022). Fast Calorimeter Simulation Challenge 2022 – Dataset 2 (v1). https://doi.org/10.5281/zenodo.6366271",
+  "files": [
+    {
+      "relativepath": "raw/dataset_2_1.hdf5",
+      "url": "https://zenodo.org/records/6366271/files/dataset_2_1.hdf5?download=1",
+      "bytes": 1356475617,
+      "sha256": "22bf0cac898be609f3cf3904612f74faf212ea7ecec01d36c580755d0efc5614"
+    },
+    {
+      "relativepath": "raw/dataset_2_2.hdf5",
+      "url": "https://zenodo.org/records/6366271/files/dataset_2_2.hdf5?download=1",
+      "bytes": 1366708391,
+      "sha256": "7561885bda9e2cfa2b0464d7ba779cd4066d89e91ce6105d73441254481e5f3a"
+    }
+  ],
+  "preparation": "See preprocessing/batch7 and per-dataset metadata.",
+  "raw_archives_included": false
+}
