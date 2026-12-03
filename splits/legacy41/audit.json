@@ -1,0 +1,1036 @@
+{
+  "sources_scanned": 64,
+  "records_scanned": 2838975,
+  "cross_source_identical_inputs": 0,
+  "cross_partition_input_pairs": {},
+  "linked_freesolv_ids_in_train": 243,
+  "fred_strict_exclusions": {
+    "validation": 48,
+    "test": 48
+  },
+  "sources": {
+    "uci_165": {
+      "policy": "concrete recipe across ages",
+      "counts": {
+        "validation": 151,
+        "train": 703,
+        "test": 151
+      },
+      "tasks": {
+        "uci_165/compressive_strength": {
+          "validation": 151,
+          "train": 703,
+          "test": 151
+        }
+      },
+      "published_groups": 428,
+      "distinct_visible_inputs": 996,
+      "primary_observation_keys": 1030,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_242": {
+      "policy": "building geometry across both targets",
+      "counts": {
+        "train": 1024,
+        "validation": 256,
+        "test": 256
+      },
+      "tasks": {
+        "uci_242/heating_load": {
+          "train": 512,
+          "validation": 128,
+          "test": 128
+        },
+        "uci_242/cooling_load": {
+          "train": 512,
+          "validation": 128,
+          "test": 128
+        }
+      },
+      "published_groups": 12,
+      "distinct_visible_inputs": 768,
+      "primary_observation_keys": 768,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_294": {
+      "policy": "recorded operating inputs (no timestamp)",
+      "counts": {
+        "train": 6669,
+        "validation": 1429,
+        "test": 1429
+      },
+      "tasks": {
+        "uci_294/net_electrical_power": {
+          "train": 6669,
+          "validation": 1429,
+          "test": 1429
+        }
+      },
+      "published_groups": 9527,
+      "distinct_visible_inputs": 9527,
+      "primary_observation_keys": 9568,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_291": {
+      "policy": "airfoil and flow condition",
+      "counts": {
+        "train": 1052,
+        "validation": 226,
+        "test": 225
+      },
+      "tasks": {
+        "uci_291/sound_pressure_level": {
+          "train": 1052,
+          "validation": 226,
+          "test": 225
+        }
+      },
+      "published_groups": 106,
+      "distinct_visible_inputs": 1503,
+      "primary_observation_keys": 1503,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_243": {
+      "policy": "hull geometry",
+      "counts": {
+        "train": 224,
+        "validation": 42,
+        "test": 42
+      },
+      "tasks": {
+        "uci_243/residuary_resistance_per_displacement_weight": {
+          "train": 224,
+          "validation": 42,
+          "test": 42
+        }
+      },
+      "published_groups": 22,
+      "distinct_visible_inputs": 308,
+      "primary_observation_keys": 308,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_1": {
+      "policy": "recorded physical inputs (no animal ID)",
+      "counts": {
+        "train": 2924,
+        "validation": 627,
+        "test": 626
+      },
+      "tasks": {
+        "uci_1/shell_ring_count": {
+          "train": 2924,
+          "validation": 627,
+          "test": 626
+        }
+      },
+      "published_groups": 4177,
+      "distinct_visible_inputs": 4177,
+      "primary_observation_keys": 4177,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_9": {
+      "policy": "recorded car name",
+      "counts": {
+        "train": 278,
+        "validation": 60,
+        "test": 60
+      },
+      "tasks": {
+        "uci_9/city_cycle_fuel_economy": {
+          "train": 278,
+          "validation": 60,
+          "test": 60
+        }
+      },
+      "published_groups": 305,
+      "distinct_visible_inputs": 398,
+      "primary_observation_keys": 398,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_477": {
+      "policy": "recorded property descriptors across transactions",
+      "counts": {
+        "train": 290,
+        "validation": 62,
+        "test": 62
+      },
+      "tasks": {
+        "uci_477/house_price_per_unit_area": {
+          "train": 290,
+          "validation": 62,
+          "test": 62
+        }
+      },
+      "published_groups": 369,
+      "distinct_visible_inputs": 394,
+      "primary_observation_keys": 414,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_29": {
+      "policy": "core hardware configuration",
+      "counts": {
+        "train": 146,
+        "validation": 32,
+        "test": 31
+      },
+      "tasks": {
+        "uci_29/published_relative_performance": {
+          "train": 146,
+          "validation": 32,
+          "test": 31
+        }
+      },
+      "published_groups": 190,
+      "distinct_visible_inputs": 190,
+      "primary_observation_keys": 209,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_87": {
+      "policy": "motor and screw combination",
+      "counts": {
+        "test": 26,
+        "train": 117,
+        "validation": 24
+      },
+      "tasks": {
+        "uci_87/servo_response": {
+          "test": 26,
+          "train": 117,
+          "validation": 24
+        }
+      },
+      "published_groups": 167,
+      "distinct_visible_inputs": 167,
+      "primary_observation_keys": 167,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_464": {
+      "policy": "normalized composition",
+      "counts": {
+        "train": 14835,
+        "validation": 3179,
+        "test": 3179
+      },
+      "tasks": {
+        "uci_464/critical_temperature": {
+          "train": 14835,
+          "validation": 3179,
+          "test": 3179
+        }
+      },
+      "published_groups": 15164,
+      "distinct_visible_inputs": 15164,
+      "primary_observation_keys": 21263,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_504": {
+      "policy": "molecular descriptors (no molecule ID)",
+      "counts": {
+        "train": 635,
+        "validation": 136,
+        "test": 136
+      },
+      "tasks": {
+        "uci_504/acute_fish_toxicity": {
+          "train": 635,
+          "validation": 136,
+          "test": 136
+        }
+      },
+      "published_groups": 775,
+      "distinct_visible_inputs": 775,
+      "primary_observation_keys": 908,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_186": {
+      "policy": "physicochemical inputs and wine type (no bottle ID)",
+      "counts": {
+        "train": 3724,
+        "validation": 798,
+        "test": 798
+      },
+      "tasks": {
+        "uci_186/wine_quality_score": {
+          "train": 3724,
+          "validation": 798,
+          "test": 798
+        }
+      },
+      "published_groups": 5320,
+      "distinct_visible_inputs": 5320,
+      "primary_observation_keys": 6497,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_320": {
+      "policy": "published student matching proxy across courses",
+      "counts": {
+        "train": 730,
+        "validation": 157,
+        "test": 156
+      },
+      "tasks": {
+        "uci_320/final_grade/mat": {
+          "train": 319,
+          "validation": 38,
+          "test": 38
+        },
+        "uci_320/final_grade/por": {
+          "train": 411,
+          "validation": 119,
+          "test": 118
+        }
+      },
+      "published_groups": 662,
+      "distinct_visible_inputs": 1042,
+      "primary_observation_keys": 1044,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_189": {
+      "policy": "participant across both outcomes",
+      "counts": {
+        "train": 8202,
+        "validation": 1772,
+        "test": 1776
+      },
+      "tasks": {
+        "uci_189/motor_updrs": {
+          "train": 4101,
+          "validation": 886,
+          "test": 888
+        },
+        "uci_189/total_updrs": {
+          "train": 4101,
+          "validation": 886,
+          "test": 888
+        }
+      },
+      "published_groups": 42,
+      "distinct_visible_inputs": 5875,
+      "primary_observation_keys": 5875,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_597": {
+      "policy": "production date",
+      "counts": {
+        "train": 844,
+        "validation": 181,
+        "test": 172
+      },
+      "tasks": {
+        "uci_597/actual_productivity": {
+          "train": 844,
+          "validation": 181,
+          "test": 172
+        }
+      },
+      "published_groups": 59,
+      "distinct_visible_inputs": 1197,
+      "primary_observation_keys": 1197,
+      "time_ranges": {
+        "train": [
+          "2015-01-01",
+          "2015-02-18"
+        ],
+        "validation": [
+          "2015-02-19",
+          "2015-03-02"
+        ],
+        "test": [
+          "2015-03-03",
+          "2015-03-11"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_275": {
+      "policy": "rental day",
+      "counts": {
+        "train": 12163,
+        "validation": 2616,
+        "test": 2600
+      },
+      "tasks": {
+        "uci_275/hourly_bike_rentals": {
+          "train": 12163,
+          "validation": 2616,
+          "test": 2600
+        }
+      },
+      "published_groups": 731,
+      "distinct_visible_inputs": 17379,
+      "primary_observation_keys": 17379,
+      "time_ranges": {
+        "train": [
+          "2011-01-01",
+          "2012-05-26"
+        ],
+        "validation": [
+          "2012-05-27",
+          "2012-09-12"
+        ],
+        "test": [
+          "2012-09-13",
+          "2012-12-31"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_492": {
+      "policy": "traffic date",
+      "counts": {
+        "train": 33743,
+        "validation": 7226,
+        "test": 7218
+      },
+      "tasks": {
+        "uci_492/hourly_traffic_volume": {
+          "train": 33743,
+          "validation": 7226,
+          "test": 7218
+        }
+      },
+      "published_groups": 40575,
+      "distinct_visible_inputs": 48187,
+      "primary_observation_keys": 48204,
+      "time_ranges": {
+        "train": [
+          "2012-10-02",
+          "2017-05-17"
+        ],
+        "validation": [
+          "2017-05-18",
+          "2018-01-25"
+        ],
+        "test": [
+          "2018-01-26",
+          "2018-09-30"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_10": {
+      "policy": "vehicle configuration",
+      "counts": {
+        "train": 141,
+        "validation": 30,
+        "test": 30
+      },
+      "tasks": {
+        "uci_10/automobile_price": {
+          "train": 141,
+          "validation": 30,
+          "test": 30
+        }
+      },
+      "published_groups": 138,
+      "distinct_visible_inputs": 193,
+      "primary_observation_keys": 201,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_265": {
+      "policy": "recorded descriptors (no protein ID)",
+      "counts": {
+        "train": 30813,
+        "validation": 6603,
+        "test": 6603
+      },
+      "tasks": {
+        "uci_265/protein_structure_rmsd": {
+          "train": 30813,
+          "validation": 6603,
+          "test": 6603
+        }
+      },
+      "published_groups": 43974,
+      "distinct_visible_inputs": 43974,
+      "primary_observation_keys": 45730,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_560": {
+      "policy": "rental day",
+      "counts": {
+        "train": 6120,
+        "validation": 1320,
+        "test": 1320
+      },
+      "tasks": {
+        "uci_560/hourly_seoul_bike_rentals": {
+          "train": 6120,
+          "validation": 1320,
+          "test": 1320
+        }
+      },
+      "published_groups": 365,
+      "distinct_visible_inputs": 8760,
+      "primary_observation_keys": 8760,
+      "time_ranges": {
+        "train": [
+          "2017-12-01",
+          "2018-08-12"
+        ],
+        "validation": [
+          "2018-08-13",
+          "2018-10-06"
+        ],
+        "test": [
+          "2018-10-07",
+          "2018-11-30"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_374": {
+      "policy": "measurement day",
+      "counts": {
+        "train": 13866,
+        "validation": 2880,
+        "test": 2989
+      },
+      "tasks": {
+        "uci_374/appliance_energy": {
+          "train": 13866,
+          "validation": 2880,
+          "test": 2989
+        }
+      },
+      "published_groups": 138,
+      "distinct_visible_inputs": 19735,
+      "primary_observation_keys": 19735,
+      "time_ranges": {
+        "train": [
+          "2016-01-11",
+          "2016-04-16"
+        ],
+        "validation": [
+          "2016-04-17",
+          "2016-05-06"
+        ],
+        "test": [
+          "2016-05-07",
+          "2016-05-27"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_501": {
+      "policy": "common date across stations",
+      "counts": {
+        "train": 288462,
+        "validation": 61770,
+        "test": 61797
+      },
+      "tasks": {
+        "uci_501/pm25_concentration": {
+          "train": 288462,
+          "validation": 61770,
+          "test": 61797
+        }
+      },
+      "published_groups": 34983,
+      "distinct_visible_inputs": 412029,
+      "primary_observation_keys": 412029,
+      "time_ranges": {
+        "train": [
+          "2013-03-01",
+          "2015-12-18"
+        ],
+        "validation": [
+          "2015-12-19",
+          "2016-07-24"
+        ],
+        "test": [
+          "2016-07-25",
+          "2017-02-28"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": [],
+      "station_ids_shared_across_splits": 12
+    },
+    "uci_551": {
+      "policy": "source year across both emissions targets",
+      "counts": {
+        "train": 44382,
+        "validation": 14302,
+        "test": 14768
+      },
+      "tasks": {
+        "uci_551/carbon_monoxide": {
+          "train": 22191,
+          "validation": 7151,
+          "test": 7384
+        },
+        "uci_551/nitrogen_oxides": {
+          "train": 22191,
+          "validation": 7151,
+          "test": 7384
+        }
+      },
+      "published_groups": 36726,
+      "distinct_visible_inputs": 36726,
+      "primary_observation_keys": 36733,
+      "time_ranges": {
+        "train": [
+          "2011",
+          "2013"
+        ],
+        "validation": [
+          "2014",
+          "2014"
+        ],
+        "test": [
+          "2015",
+          "2015"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_440": {
+      "policy": "kernel tile family (MWG, NWG, KWG)",
+      "counts": {
+        "test": 35968,
+        "validation": 36064,
+        "train": 169568
+      },
+      "tasks": {
+        "uci_440/mean_kernel_runtime": {
+          "test": 35968,
+          "validation": 36064,
+          "train": 169568
+        }
+      },
+      "published_groups": 241600,
+      "distinct_visible_inputs": 241600,
+      "primary_observation_keys": 241600,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_332": {
+      "policy": "publication date",
+      "counts": {
+        "train": 27772,
+        "validation": 5922,
+        "test": 5950
+      },
+      "tasks": {
+        "uci_332/article_share_count": {
+          "train": 27772,
+          "validation": 5922,
+          "test": 5950
+        }
+      },
+      "published_groups": 39644,
+      "distinct_visible_inputs": 39644,
+      "primary_observation_keys": 39644,
+      "time_ranges": {
+        "train": [
+          "2013-01-07",
+          "2014-06-25"
+        ],
+        "validation": [
+          "2014-06-26",
+          "2014-09-29"
+        ],
+        "test": [
+          "2014-09-30",
+          "2014-12-27"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_555": {
+      "policy": "linked listings, property proxies and text",
+      "counts": {
+        "train": 69494,
+        "validation": 14892,
+        "test": 14891
+      },
+      "tasks": {
+        "uci_555/monthly_apartment_rent": {
+          "train": 69494,
+          "validation": 14892,
+          "test": 14891
+        }
+      },
+      "published_groups": 61375,
+      "distinct_visible_inputs": 99078,
+      "primary_observation_keys": 99426,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_162": {
+      "policy": "spatial grid cell",
+      "counts": {
+        "test": 77,
+        "train": 359,
+        "validation": 77
+      },
+      "tasks": {
+        "uci_162/burned_forest_area": {
+          "test": 77,
+          "train": 359,
+          "validation": 77
+        }
+      },
+      "published_groups": 36,
+      "distinct_visible_inputs": 504,
+      "primary_observation_keys": 517,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_925": {
+      "policy": "subject across devices",
+      "counts": {
+        "train": 1420,
+        "test": 304,
+        "validation": 305
+      },
+      "tasks": {
+        "uci_925/oral_monitor_temperature": {
+          "train": 1420,
+          "test": 304,
+          "validation": 305
+        }
+      },
+      "published_groups": 1026,
+      "distinct_visible_inputs": 2029,
+      "primary_observation_keys": 2029,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "empathy": {
+      "policy": "response session and normalized essay across outcomes",
+      "counts": {
+        "train": 2600,
+        "validation": 560,
+        "test": 560
+      },
+      "tasks": {
+        "empathy/empathy": {
+          "train": 1300,
+          "validation": 280,
+          "test": 280
+        },
+        "empathy/distress": {
+          "train": 1300,
+          "validation": 280,
+          "test": 280
+        }
+      },
+      "published_groups": 372,
+      "distinct_visible_inputs": 1859,
+      "primary_observation_keys": 1860,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": [],
+      "article_ids_shared_across_splits": 327
+    },
+    "freesolv": {
+      "policy": "scaffold with QM9 train constraints",
+      "counts": {
+        "train": 549,
+        "validation": 47,
+        "test": 46
+      },
+      "tasks": {
+        "freesolv/experimental_hydration_free_energy": {
+          "train": 549,
+          "validation": 47,
+          "test": 46
+        }
+      },
+      "published_groups": 63,
+      "distinct_visible_inputs": 642,
+      "primary_observation_keys": 642,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "gb1": {
+      "policy": "observed variant identity within one assay",
+      "counts": {
+        "train": 104553,
+        "validation": 22404,
+        "test": 22404
+      },
+      "tasks": {
+        "gb1/relative_igg_fc_binding_fitness": {
+          "train": 104553,
+          "validation": 22404,
+          "test": 22404
+        }
+      },
+      "published_groups": 149361,
+      "distinct_visible_inputs": 149361,
+      "primary_observation_keys": 149361,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "jdft2d": {
+      "policy": "reduced composition",
+      "counts": {
+        "validation": 96,
+        "train": 445,
+        "test": 95
+      },
+      "tasks": {
+        "jdft2d/dft_exfoliation_energy": {
+          "validation": 96,
+          "train": 445,
+          "test": 95
+        }
+      },
+      "published_groups": 568,
+      "distinct_visible_inputs": 636,
+      "primary_observation_keys": 636,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "camels_gb": {
+      "policy": "entire catchment across all observation windows",
+      "counts": {
+        "train": 227182,
+        "test": 48721,
+        "validation": 48753
+      },
+      "tasks": {
+        "camels_gb/next_day_specific_discharge": {
+          "train": 227182,
+          "test": 48721,
+          "validation": 48753
+        }
+      },
+      "published_groups": 671,
+      "distinct_visible_inputs": 324656,
+      "primary_observation_keys": 324656,
+      "time_ranges": {},
+      "windows_checked": 324656,
+      "excluded_column_names_in_input": []
+    },
+    "uci_713": {
+      "policy": "bidder capacity configuration",
+      "counts": {
+        "test": 299,
+        "validation": 310,
+        "train": 1434
+      },
+      "tasks": {
+        "uci_713/mean_verification_time": {
+          "test": 299,
+          "validation": 310,
+          "train": 1434
+        }
+      },
+      "published_groups": 24,
+      "distinct_visible_inputs": 2043,
+      "primary_observation_keys": 2043,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_335": {
+      "policy": "source video",
+      "counts": {
+        "validation": 10318,
+        "test": 10317,
+        "train": 48149
+      },
+      "tasks": {
+        "uci_335/transcoding_time": {
+          "validation": 10318,
+          "test": 10317,
+          "train": 48149
+        }
+      },
+      "published_groups": 1099,
+      "distinct_visible_inputs": 68703,
+      "primary_observation_keys": 68784,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "uci_1186": {
+      "policy": "Agriblock",
+      "counts": {
+        "train": 1627,
+        "test": 353,
+        "validation": 358
+      },
+      "tasks": {
+        "uci_1186/paddy_output_kg": {
+          "train": 1627,
+          "test": 353,
+          "validation": 358
+        }
+      },
+      "published_groups": 6,
+      "distinct_visible_inputs": 410,
+      "primary_observation_keys": 2789,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "sdss_dr17": {
+      "policy": "sky cell and object",
+      "counts": {
+        "train": 36448,
+        "validation": 7810,
+        "test": 7810
+      },
+      "tasks": {
+        "sdss_dr17/galaxy_spectroscopic_redshift": {
+          "train": 36448,
+          "validation": 7810,
+          "test": 7810
+        }
+      },
+      "published_groups": 633,
+      "distinct_visible_inputs": 52068,
+      "primary_observation_keys": 52068,
+      "time_ranges": {},
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    },
+    "fred_md": {
+      "policy": "target month across both series",
+      "counts": {
+        "train": 1104,
+        "validation": 236,
+        "test": 236
+      },
+      "tasks": {
+        "fred_md/cpiaucsl": {
+          "train": 552,
+          "validation": 118,
+          "test": 118
+        },
+        "fred_md/unrate": {
+          "train": 552,
+          "validation": 118,
+          "test": 118
+        }
+      },
+      "published_groups": 788,
+      "distinct_visible_inputs": 788,
+      "primary_observation_keys": 788,
+      "time_ranges": {
+        "train": [
+          "1961-01",
+          "2006-12"
+        ],
+        "validation": [
+          "2007-01",
+          "2016-10"
+        ],
+        "test": [
+          "2016-11",
+          "2026-09"
+        ]
+      },
+      "windows_checked": 1576,
+      "excluded_column_names_in_input": []
+    },
+    "faostat_qcl": {
+      "policy": "reporting area across crops and years",
+      "counts": {
+        "test": 3192,
+        "train": 14922,
+        "validation": 3197
+      },
+      "tasks": {
+        "faostat_qcl/next_annual_crop_yield": {
+          "test": 3192,
+          "train": 14922,
+          "validation": 3197
+        }
+      },
+      "published_groups": 418,
+      "distinct_visible_inputs": 21311,
+      "primary_observation_keys": 21311,
+      "time_ranges": {},
+      "windows_checked": 21311,
+      "excluded_column_names_in_input": []
+    },
+    "uci_487": {
+      "policy": "experiment file in measurement-time order",
+      "counts": {
+        "train": 900,
+        "validation": 200,
+        "test": 200
+      },
+      "tasks": {
+        "uci_487/mean_co_concentration": {
+          "train": 900,
+          "validation": 200,
+          "test": 200
+        }
+      },
+      "published_groups": 13,
+      "distinct_visible_inputs": 1300,
+      "primary_observation_keys": 1300,
+      "time_ranges": {
+        "train": [
+          "2016-09-30T21:04:47.778",
+          "2016-10-11T11:03:15.810"
+        ],
+        "validation": [
+          "2016-10-11T11:58:01.863",
+          "2016-10-14T15:46:24.949"
+        ],
+        "test": [
+          "2016-10-14T19:14:28.807",
+          "2016-10-17T06:49:25.768"
+        ]
+      },
+      "windows_checked": 0,
+      "excluded_column_names_in_input": []
+    }
+  }
+}

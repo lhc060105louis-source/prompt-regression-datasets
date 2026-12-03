@@ -1,0 +1,207 @@
+{
+  "uci_165": {
+    "train": 703,
+    "validation": 151,
+    "test": 151
+  },
+  "uci_242": {
+    "train": 1024,
+    "validation": 256,
+    "test": 256
+  },
+  "uci_294": {
+    "train": 6669,
+    "validation": 1429,
+    "test": 1429
+  },
+  "uci_291": {
+    "train": 1052,
+    "validation": 226,
+    "test": 225
+  },
+  "uci_243": {
+    "train": 224,
+    "validation": 42,
+    "test": 42
+  },
+  "uci_1": {
+    "train": 2924,
+    "validation": 627,
+    "test": 626
+  },
+  "uci_9": {
+    "train": 278,
+    "validation": 60,
+    "test": 60
+  },
+  "uci_477": {
+    "train": 290,
+    "validation": 62,
+    "test": 62
+  },
+  "uci_29": {
+    "train": 146,
+    "validation": 32,
+    "test": 31
+  },
+  "uci_87": {
+    "train": 117,
+    "validation": 24,
+    "test": 26
+  },
+  "uci_464": {
+    "train": 14835,
+    "validation": 3179,
+    "test": 3179
+  },
+  "uci_504": {
+    "train": 635,
+    "validation": 136,
+    "test": 136
+  },
+  "uci_186": {
+    "train": 3724,
+    "validation": 798,
+    "test": 798
+  },
+  "uci_320": {
+    "train": 730,
+    "validation": 157,
+    "test": 156
+  },
+  "uci_189": {
+    "train": 8202,
+    "validation": 1772,
+    "test": 1776
+  },
+  "uci_597": {
+    "train": 844,
+    "validation": 181,
+    "test": 172
+  },
+  "uci_275": {
+    "train": 12163,
+    "validation": 2616,
+    "test": 2600
+  },
+  "uci_492": {
+    "train": 33743,
+    "validation": 7226,
+    "test": 7218
+  },
+  "uci_10": {
+    "train": 141,
+    "validation": 30,
+    "test": 30
+  },
+  "uci_265": {
+    "train": 30813,
+    "validation": 6603,
+    "test": 6603
+  },
+  "uci_560": {
+    "train": 6120,
+    "validation": 1320,
+    "test": 1320
+  },
+  "uci_374": {
+    "train": 13866,
+    "validation": 2880,
+    "test": 2989
+  },
+  "uci_501": {
+    "train": 288462,
+    "validation": 61770,
+    "test": 61797
+  },
+  "uci_551": {
+    "train": 44382,
+    "validation": 14302,
+    "test": 14768
+  },
+  "uci_440": {
+    "train": 169568,
+    "validation": 36064,
+    "test": 35968
+  },
+  "uci_332": {
+    "train": 27772,
+    "validation": 5922,
+    "test": 5950
+  },
+  "uci_555": {
+    "train": 69494,
+    "validation": 14892,
+    "test": 14891
+  },
+  "uci_162": {
+    "train": 359,
+    "validation": 77,
+    "test": 77
+  },
+  "uci_925": {
+    "train": 1420,
+    "validation": 305,
+    "test": 304
+  },
+  "empathy": {
+    "train": 2600,
+    "validation": 560,
+    "test": 560
+  },
+  "freesolv": {
+    "train": 549,
+    "validation": 47,
+    "test": 46
+  },
+  "gb1": {
+    "train": 104553,
+    "validation": 22404,
+    "test": 22404
+  },
+  "jdft2d": {
+    "train": 445,
+    "validation": 96,
+    "test": 95
+  },
+  "camels_gb": {
+    "train": 227182,
+    "validation": 48753,
+    "test": 48721
+  },
+  "uci_713": {
+    "train": 1434,
+    "validation": 310,
+    "test": 299
+  },
+  "uci_335": {
+    "train": 48149,
+    "validation": 10318,
+    "test": 10317
+  },
+  "uci_1186": {
+    "train": 1627,
+    "validation": 358,
+    "test": 353
+  },
+  "sdss_dr17": {
+    "train": 36448,
+    "validation": 7810,
+    "test": 7810
+  },
+  "fred_md": {
+    "train": 1104,
+    "validation": 236,
+    "test": 236
+  },
+  "faostat_qcl": {
+    "train": 14922,
+    "validation": 3197,
+    "test": 3192
+  },
+  "uci_487": {
+    "train": 900,
+    "validation": 200,
+    "test": 200
+  }
+}
