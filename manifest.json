@@ -2857,6 +2857,6 @@
   "distribution_format": "UTF-8 JSON Lines, gzip compressed, at most 100000 records per shard",
   "source_release": "2.6.0",
   "distribution_version": "2.6.0-github.1",
-  "split_policy": "Source partitions are preserved where available, including the mango source cohorts and CaloChallenge training/reference files. Suggested research assignments for batches 5, 6 and 7 and the remaining 41 legacy sources are in splits/. For legacy suggestions join splits/legacy41/assignments.csv.gz by sample_id. Strict FRED window isolation additionally omits splits/legacy41/fred_strict_exclusions.csv. See splits/legacy41/README.md and the source-specific metadata.",
+  "split_policy": "Source partitions are preserved where available, including the mango source cohorts and CaloChallenge training/reference files. Suggested research assignments for batches 5, 6 and 7 and the remaining 41 legacy sources are in splits/. For legacy suggestions join splits/legacy41/assignments.csv.gz by sample_id. Strict FRED window isolation additionally omits splits/legacy41/fred_strict_exclusions.csv. For ASAP2, C-MAPSS and UJIIndoorLoc, splits/official_validation/assignments.csv.gz derives validation from official training while retaining the official test membership. See the corresponding split guides and source metadata.",
   "exclusion_count_note": "Source row exclusions only. Excluded engines/windows and unsampled temporal origins have separate source-specific counts; do not add these different units."
 }

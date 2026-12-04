@@ -1,0 +1,17 @@
+{
+  "asap2": {
+    "train": 14711,
+    "validation": 2596,
+    "test": 7421
+  },
+  "cmapss": {
+    "train": 12689,
+    "validation": 2248,
+    "test": 690
+  },
+  "uci_310": {
+    "train": 32240,
+    "validation": 6060,
+    "test": 2222
+  }
+}

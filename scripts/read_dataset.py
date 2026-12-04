@@ -19,11 +19,19 @@ def iter_legacy_split(dataset_id, split, *, strict_windows=True, root=ROOT):
     Strict mode also omits FRED validation/test windows that touch the previous
     partition. Set strict_windows=False for rolling one-step evaluation.
     """
-    root = pathlib.Path(root)
-    folder = root / "splits" / "legacy41"
+    return _iter_assigned_split(dataset_id, split, pathlib.Path(root), "legacy41", strict_windows)
+
+
+def iter_official_holdout(dataset_id, split, *, root=ROOT):
+    """Read ASAP2, C-MAPSS or UJI with validation held out from official training."""
+    return _iter_assigned_split(dataset_id, split, pathlib.Path(root), "official_validation", False)
+
+
+def _iter_assigned_split(dataset_id, split, root, collection, strict_windows):
+    folder = root / "splits" / collection
     counts = json.loads((folder / "summary.json").read_bytes())
     if dataset_id not in counts or split not in counts[dataset_id]:
-        raise ValueError(f"Unknown legacy source or split: {dataset_id}, {split}")
+        raise ValueError(f"Unknown {collection} source or split: {dataset_id}, {split}")
     selected = set()
     with gzip.open(folder / "assignments.csv.gz", "rt", encoding="utf8", newline="") as stream:
         for item in csv.DictReader(stream):

@@ -1,0 +1,151 @@
+{
+  "asap2": {
+    "official_counts": {
+      "train": 17307,
+      "test": 7421
+    },
+    "test_membership_changes": 0,
+    "tasks": {
+      "asap2/holistic_essay_score": {
+        "validation": 2596,
+        "train": 14711,
+        "test": 7421
+      }
+    },
+    "strata": {
+      "\"A Cowboy Who Rode the Waves\"": {
+        "validation": 247,
+        "train": 1401,
+        "test": 527
+      },
+      "The Face on Mars": {
+        "train": 1780,
+        "validation": 314,
+        "test": 921
+      },
+      "Does the electoral college work?": {
+        "train": 1739,
+        "validation": 307
+      },
+      "Exploring Venus": {
+        "train": 2564,
+        "validation": 453,
+        "test": 1463
+      },
+      "Facial action coding system": {
+        "validation": 456,
+        "train": 2587,
+        "test": 1840
+      },
+      "Driverless cars": {
+        "train": 2975,
+        "validation": 525,
+        "test": 2670
+      },
+      "Car-free cities": {
+        "train": 1665,
+        "validation": 294
+      }
+    },
+    "distinct_keys_checked": {
+      "visible_input": 24728,
+      "published_group": 24728,
+      "essay": 24728,
+      "source_row": 24728
+    },
+    "cross_partition_keys": {
+      "visible_input": 0,
+      "published_group": 0,
+      "essay": 0,
+      "source_row": 0
+    }
+  },
+  "cmapss": {
+    "official_counts": {
+      "train": 14937,
+      "test": 690
+    },
+    "test_membership_changes": 0,
+    "tasks": {
+      "cmapss/remaining_useful_life": {
+        "train": 12689,
+        "validation": 2248,
+        "test": 690
+      }
+    },
+    "strata": {
+      "FD001": {
+        "train": 1617,
+        "validation": 289,
+        "test": 100
+      },
+      "FD002": {
+        "train": 4220,
+        "validation": 751,
+        "test": 253
+      },
+      "FD003": {
+        "train": 1977,
+        "validation": 345,
+        "test": 100
+      },
+      "FD004": {
+        "train": 4875,
+        "validation": 863,
+        "test": 237
+      }
+    },
+    "distinct_keys_checked": {
+      "visible_input": 15627,
+      "published_group": 1399,
+      "engine": 1399,
+      "source_row": 16317,
+      "sensor_row": 181059
+    },
+    "cross_partition_keys": {
+      "visible_input": 0,
+      "published_group": 0,
+      "engine": 0,
+      "source_row": 0,
+      "sensor_row": 0
+    }
+  },
+  "uci_310": {
+    "official_counts": {
+      "train": 38300,
+      "test": 2222
+    },
+    "test_membership_changes": 0,
+    "tasks": {
+      "uci_310/map_x": {
+        "train": 16120,
+        "validation": 3030,
+        "test": 1111
+      },
+      "uci_310/map_y": {
+        "train": 16120,
+        "validation": 3030,
+        "test": 1111
+      }
+    },
+    "strata": {
+      "all": {
+        "train": 32240,
+        "validation": 6060,
+        "test": 2222
+      }
+    },
+    "distinct_keys_checked": {
+      "visible_input": 20190,
+      "published_group": 47,
+      "source_row": 20972,
+      "session": 47
+    },
+    "cross_partition_keys": {
+      "visible_input": 0,
+      "published_group": 0,
+      "source_row": 0,
+      "session": 0
+    }
+  }
+}
