@@ -167,7 +167,8 @@ print(sample["label"])   # 用于监督或评测的数值答案
 
 | 来源 | 可用的划分 |
 |---|---|
-| CompLex、ASAP 2.0、NASA C-MAPSS、UJIIndoorLoc（4 个来源） | `split` 保留原发布方提供的分区。各来源提供的分区种类可能不同。 |
+| CompLex | 保留官方训练、验证、测试分区。 |
+| ASAP 2.0、NASA C-MAPSS、UJIIndoorLoc | 扩展分支已从官方训练集按作文、发动机或采集会话留出验证集。[读取方法、计数与审计](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/1f0d9f3bae1b6876208ee6457a84705c2ab3a8c5/splits/official_validation/README.md) |
 | v2.4.0 新增的 7 个来源 | 样本中的 `split` 为 `unassigned`。可按 `sample_id` 关联[建议划分表](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/splits/batch5/assignments.csv.gz)。例如，同一个词的三个评分放在同一分区，零售数据按预测周先后划分。[各分区样本数](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/splits/batch5/summary.json) |
 | v2.5.0 新增的 3 个游戏来源 | 按 `sample_id` 关联[电竞与游戏划分表](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/splits/batch6/assignments.csv.gz)。Dota 2 按开赛年份，马力欧按关卡制作者及相同输入，星际争霸按相同玩家背景分组。源记录的 `split` 为 `unassigned`。[各分区样本数](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/splits/batch6/summary.json) |
 | v2.6.0 新增的 9 个来源 | [逐样本划分表](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/splits/batch7/assignments.csv.gz)和[各分区计数](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/splits/batch7/summary.json)。芒果沿用作者分区，CaloChallenge 在原参考文件的十个入射能量分位区间各留 1,000 条测试，其余 90,000 条加入训练。该任务共 180,025 条训练、9,975 条验证、10,000 条测试。使用 Jev 自定义划分时，按 `sample_id` 关联划分表，原记录的 `split` 仅表示来源分区。其余来源依据时间或已知相关组划分。[各任务说明](https://github.com/lhc060105louis-source/prompt-regression-datasets/blob/d0858dc579b2bc00164e17758bde54b1faebbdfa/preprocessing/batch7/README.md) |
